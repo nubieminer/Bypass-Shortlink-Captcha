@@ -1,0 +1,11 @@
+# local test artifacts
+*.har
+*.HAR
+*.PNG
+*.png
+!assets/images/*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
