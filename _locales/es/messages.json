@@ -1,0 +1,753 @@
+{
+    "accountSettings": {
+        "message": "Ajustes de la cuenta"
+    },
+    "accountSuccessfullyConnected": {
+        "message": "¡La cuenta conectada con éxito!"
+    },
+    "apiKey": {
+        "message": "API-KEY:"
+    },
+    "autoSubmitNoRules": {
+        "message": "Aún no se agregaron reglas..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "blackListDomain": {
+        "message": "Lista negra de URL"
+    },
+    "cancel": {
+        "message": "Cancelar"
+    },
+    "clickDescription": {
+        "message": "Introduce una lista de dominios o URLs donde se deben desactivar los scripts de la extensión. Las captchas en esos dominios no se resolverán."
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "Lista de dominios Enterprise hCaptcha"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "Introduce una lista de dominios o URL para los que se debe resolver hCaptcha Enterprise."
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "Configuración de clics"
+    },
+    "connect": {
+        "message": "Conectar"
+    },
+    "contactUs": {
+        "message": "Contactenos: <a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">Crea una cuenta </a> para obtenerlo.",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "Retraso"
+    },
+    "delete": {
+        "message": "Borrar"
+    },
+    "doNotHaveApiKey": {
+        "message": "¿No tiene API-KEY?"
+    },
+    "edit": {
+        "message": "Editar"
+    },
+    "enablePlugin": {
+        "message": "Habilitar extensión"
+    },
+    "pluginToggleOn": {
+        "message": "ON"
+    },
+    "pluginToggleOff": {
+        "message": "OFF"
+    },
+    "captchaTokensTitle": {
+        "message": "Token"
+    },
+    "captchaClicksTitle": {
+        "message": "Clicks"
+    },
+    "enabledSolveAutomatically": {
+        "message": "Activado / Resolver automáticalmente"
+    },
+    "enabledDecisionAntibot": {
+        "message": "Resolver captcha después de éxito AntiBot"
+    },
+    "enabledOneCaptcha": {
+        "message": "Resolver solo un captcha por página"
+    },
+    "solverPanelPinned": {
+        "message": "Panel de solución en la esquina inferior derecha"
+    },
+    "enabledrefreshPage": {
+        "message": "Actualizar la página si no se puede resolver el captcha"
+    },
+    "enabledDeleteCoockie": {
+        "message": "Eliminar cookies de sesión al actualizar la página"
+    },
+    "extDescription": {
+        "message": "La extensión para resolver automáticalmente los CAPTCHAs en cualqer página web."
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "Ajustes generales:"
+    },
+    "resetSettingsTitle": {
+        "message": "Restablecer ajustes"
+    },
+    "resetSettingsAction": {
+        "message": "Restablecer"
+    },
+    "resetSettingsConfirm": {
+        "message": "¿Restablecer todos los ajustes a los valores predeterminados?"
+    },
+    "resetSettingsDone": {
+        "message": "Ajustes restablecidos."
+    },
+    "detailedSettings": {
+        "message": "Ajustes detallados:"
+    },
+    "siteRulesTitle": {
+        "message": "Reglas del sitio"
+    },
+    "siteRulesDescription": {
+        "message": "Habilita solo los métodos seleccionados para las URLs coincidentes. Puedes indicar varias URLs separadas por comas."
+    },
+    "siteRulesCreate": {
+        "message": "Crear regla"
+    },
+    "siteRulesUrl": {
+        "message": "URL (contiene)"
+    },
+    "siteRulesMethods": {
+        "message": "Métodos"
+    },
+    "siteRulesEmpty": {
+        "message": "Aún no hay reglas del sitio..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "¡Guarda o cancela primero la regla abierta!"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "¡La URL es obligatoria!"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "¡Selecciona al menos un método!"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "Eliminar regla"
+    },
+    "scriptRulesTitle": {
+        "message": "Reglas de scripts"
+    },
+    "scriptRulesDescription": {
+        "message": "Inyectar un archivo JS cuando la URL coincide. Puedes indicar varias URLs separadas por comas. Activa \"Permitir scripts de usuario\" en chrome://extensions."
+    },
+    "windowConfigTitle": {
+        "message": "Acceso a la configuración via window"
+    },
+    "windowConfigDescription": {
+        "message": "Si se indica un nombre, la configuración estará disponible como window.<nombre>. Déjalo vacío para desactivar."
+    },
+    "windowConfigNameLabel": {
+        "message": "Nombre de variable"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "Ej.: TertuyulConfig"
+    },
+    "scriptRulesCreate": {
+        "message": "Crear regla"
+    },
+    "scriptRulesEditCode": {
+        "message": "Código"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "Archivo JS"
+    },
+    "scriptRulesFileHint": {
+        "message": "Archivo actual:"
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "¡Guarda o cancela primero la regla abierta!"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "¡La URL es obligatoria!"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "¡Se requiere un archivo JS!"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "Activa \"Permitir scripts de usuario\" en chrome://extensions — de lo contrario el script no funcionará."
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "¡No se pudo guardar el archivo!"
+    },
+    "scriptEditorTitle": {
+        "message": "Editor de scripts"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "Archivo"
+    },
+    "scriptEditorValidate": {
+        "message": "Validar"
+    },
+    "scriptEditorValidateOk": {
+        "message": "No se encontraron errores."
+    },
+    "scriptEditorValidateFail": {
+        "message": "Error:"
+    },
+    "scriptEditorLoadError": {
+        "message": "No se encontró el código. Pégalo aquí y guarda."
+    },
+    "scriptEditorSaveError": {
+        "message": "No se pudo guardar el código."
+    },
+    "scriptEditorSaved": {
+        "message": "Código guardado."
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "Eliminar regla"
+    },
+    "blackListTitle": {
+        "message": "Gestión de lista negra"
+    },
+    "proxyHost": {
+        "message": "IP/Host"
+    },
+    "proxyPort": {
+        "message": "Puerto"
+    },
+    "proxyLogin": {
+        "message": "Usuario"
+    },
+    "proxyPassword": {
+        "message": "Contraseña"
+    },
+    "haveAnyQuestions": {
+        "message": "¿Tiene preguntas o sugerencias?"
+    },
+    "ifErrorRepeat": {
+        "message": "En caso de error, repetir"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "Lista de dominios"
+    },
+    "login": {
+        "message": "Iniciar sesión"
+    },
+    "logout": {
+        "message": "Cerrar sesión"
+    },
+    "manualLink": {
+        "message": "Manual"
+    },
+    "markAsCaptchaSource": {
+        "message": "Marcar como fuente de captcha"
+    },
+    "minScore": {
+        "message": "min. score:"
+    },
+    "normalManual": {
+        "message": "La ubicación de la imagen de captcha fue guardado. Ahora, elija dónde poner la respuesta."
+    },
+    "optionsPageTitle": {
+        "message": "Ajustes de 2Captcha Extensión"
+    },
+    "proxySettings": {
+        "message": "Ajustes de proxy"
+    },
+    "proxySettingsDescription": {
+        "message": "Este proxy se enviará para resolver el captcha."
+    },
+    "proxyType": {
+        "message": "Tipo de proxy"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "Pon la respuesta de captcha aquí"
+    },
+    "save": {
+        "message": "Ahorrar"
+    },
+    "seconds": {
+        "message": "segundos"
+    },
+    "settingsLink": {
+        "message": "Ajustes"
+    },
+    "solveWith2Captcha": {
+        "message": "Resolver con 2Captcha"
+    },
+    "solved": {
+        "message": "Captcha está resuelta!"
+    },
+    "solving": {
+        "message": "Resolviendo..."
+    },
+    "submitFormsAutomatically": {
+        "message": "Enviar formularios automáticalmente"
+    },
+    "times": {
+        "message": "veces"
+    },
+    "useProxy": {
+        "message": "Usar proxy"
+    },
+    "showExamplesBtn": {
+        "message": "Mostrar ejemplos"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. Hacer clic en el elemento con id \"login-button\""
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. Recorrer el DOM:"
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. Ejecutar función predefinida:"
+    },
+    "hcaptchabase64Attempts": {
+        "message": "Número de intentos para resolver hCaptcha Click"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "Inyección de script para reCaptcha (usar con precaución)"
+    },
+    "defaultTimeoutToken": {
+        "message": "Tiempo de espera para la solución de tokens de captcha (seg)"
+    },
+    "defaultTimeout": {
+        "message": "Tiempo de espera para la solución de captchas regulares (seg)"
+    },
+    "attemptsLimit": {
+        "message": "Número de intentos para resolver el captcha"
+    },
+    "reviews": {
+        "message": "Por favor, deja una reseña"
+    },
+    "enabledHumanMove": {
+        "message": "Obtener la trayectoria del movimiento del ratón"
+    },
+    "enabledVisualMove": {
+        "message": "Visualización del movimiento del ratón"
+    },
+    "topUpBalance": {
+        "message": "Top up"
+    },
+    "docsPageTitle": {
+        "message": "Documentación"
+    },
+    "docsIntro": {
+        "message": "Resumen completo de todas las configuraciones de la extensión."
+    },
+    "docsAccountTitle": {
+        "message": "Cuenta"
+    },
+    "docsGeneralTitle": {
+        "message": "Configuración general"
+    },
+    "docsCaptchaTitle": {
+        "message": "Métodos de resolución"
+    },
+    "docsDetailedTitle": {
+        "message": "Configuración detallada"
+    },
+    "docsApiKey": {
+        "message": "<strong>API key</strong> — clave para conectar tu cuenta y usar el servicio."
+    },
+    "docsEnablePlugin": {
+        "message": "<strong>ON/OFF</strong> — activa o desactiva la extensión."
+    },
+    "docsAutoSubmitForms": {
+        "message": "<strong>Enviar formularios automáticamente</strong> — envía el formulario tras resolver la captcha."
+    },
+    "docsAfterDecisionAntibot": {
+        "message": "<strong>Resolver después de AntiBot</strong> — inicia la resolución cuando AntiBot se completa."
+    },
+    "docsRefreshPage": {
+        "message": "<strong>Actualizar página en error</strong> — recarga si la captcha no se resolvió."
+    },
+    "docsDeleteCookie": {
+        "message": "<strong>Eliminar cookies de sesión al actualizar</strong> — limpia cookies de sesión antes de recargar."
+    },
+    "docsOneCaptchaPerPage": {
+        "message": "<strong>Resolver solo una captcha por página</strong> — ignora otras captchas."
+    },
+    "docsInterceptorRecaptcha": {
+        "message": "<strong>Inyección de script reCaptcha</strong> — habilita la intercepción reCaptcha (con precaución)."
+    },
+    "docsDefaultTimeoutToken": {
+        "message": "<strong>Tiempo de espera de tokens</strong> — timeout para tokens reCAPTCHA/hCaptcha."
+    },
+    "docsDefaultTimeout": {
+        "message": "<strong>Tiempo de espera de captchas normales</strong> — timeout para imágenes/click."
+    },
+    "docsAttemptsLimit": {
+        "message": "<strong>Límite de intentos</strong> — máximo de intentos por widget."
+    },
+    "docsSolveHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — habilita la resolución de hCaptcha."
+    },
+    "docsHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — modo token estándar."
+    },
+    "docsHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — resolución de retos de clic/imagen."
+    },
+    "docsSolveRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — habilita la resolución de reCaptcha V2."
+    },
+    "docsSolveRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — habilita la resolución de reCaptcha V3."
+    },
+    "docsSolveTurnstile": {
+        "message": "<strong>Turnstile</strong> — habilita la resolución de Cloudflare Turnstile."
+    },
+    "docsSolveGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — habilita la resolución de Geetest."
+    },
+    "docsSolveSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — habilita la resolución de Yandex SmartCaptcha."
+    },
+    "docsSolveAmazon": {
+        "message": "<strong>Amazon</strong> — habilita la resolución de Amazon/AWS WAF."
+    },
+    "docsSolveTencent": {
+        "message": "<strong>Tencent</strong> — habilita la resolución de Tencent."
+    },
+    "docsSolveYidun": {
+        "message": "<strong>Yidun</strong> — habilita la resolución de Yidun."
+    },
+    "docsSolveCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — habilita la resolución de CaptchaFox."
+    },
+    "docsSolveAntiBot": {
+        "message": "<strong>AntiBot</strong> — habilita la resolución de AntiBot."
+    },
+    "docsSolveIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — habilita la resolución de IconCaptcha."
+    },
+    "docsSolvepCaptcha": {
+        "message": "<strong>pCaptcha</strong> — habilita la resolución de pCaptcha."
+    },
+    "docsSolveNormal": {
+        "message": "<strong>Imágenes</strong> — resuelve captchas de texto en imágenes."
+    },
+    "docsSolveFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — habilita la resolución de FaucetPay."
+    },
+    "docsSolveUpside": {
+        "message": "<strong>Upside-Down</strong> — habilita la resolución de Upside-Down."
+    },
+    "docsBlackList": {
+        "message": "<strong>Lista negra</strong> — desactiva los scripts de la extensión en dominios/URLs indicados."
+    },
+    "docsProxy": {
+        "message": "<strong>Proxy</strong> — se enviará en las solicitudes de resolución."
+    },
+    "docsSiteRules": {
+        "message": "<strong>Reglas del sitio</strong> — selecciona métodos para URLs coincidentes."
+    },
+    "docsScriptRules": {
+        "message": "<strong>Reglas de scripts</strong> — inyecta un archivo JS en URLs coincidentes (requiere \"Permitir scripts de usuario\" en chrome://extensions)."
+    },
+    "docsMenuAbout": {
+        "message": "Acerca de"
+    },
+    "docsMenuApiKey": {
+        "message": "API key"
+    },
+    "docsMenuEnablePlugin": {
+        "message": "ON/OFF"
+    },
+    "docsMenuSolveAutomatically": {
+        "message": "Resolver automáticamente"
+    },
+    "docsMenuAutoSubmit": {
+        "message": "Auto envío"
+    },
+    "docsMenuTimeouts": {
+        "message": "Tiempos de espera"
+    },
+    "docsMenuAttemptsLimit": {
+        "message": "Límite de intentos"
+    },
+    "docsMenuBlacklist": {
+        "message": "Lista negra"
+    },
+    "docsMenuProxy": {
+        "message": "Proxy"
+    },
+    "docsMenuSiteRules": {
+        "message": "Reglas del sitio"
+    },
+    "docsMenuScriptRules": {
+        "message": "Reglas de scripts"
+    },
+    "docsAboutTitle": {
+        "message": "Acerca de"
+    },
+    "docsAboutText1": {
+        "message": "Tertuyul Solver & Bypass es una herramienta potente de automatización que detecta captchas y ejecuta tus escenarios en las páginas."
+    },
+    "docsAboutText2": {
+        "message": "Envía captchas para resolverlos con tu cuenta, inserta las respuestas y permite controlar el comportamiento con reglas y scripts de usuario."
+    },
+    "docsApiKeyTitle": {
+        "message": "API key"
+    },
+    "docsApiKeyText": {
+        "message": "La API key es necesaria para conectar tu cuenta. Puedes obtenerla en tu panel."
+    },
+    "docsEnablePluginTitle": {
+        "message": "ON/OFF"
+    },
+    "docsEnablePluginText": {
+        "message": "Activa o desactiva completamente la extensión."
+    },
+    "docsSolveAutomaticallyTitle": {
+        "message": "Resolver automáticamente"
+    },
+    "docsSolveAutomaticallyText": {
+        "message": "Activa solo los tipos de captcha que quieres resolver automáticamente."
+    },
+    "docsSolveAutomaticallyList": {
+        "message": "<ul><li>Desactivado — aparece un botón de resolver.</li><li>Activado — se envía automáticamente.</li></ul>"
+    },
+    "docsAutoSubmitTitle": {
+        "message": "Auto envío de formularios"
+    },
+    "docsAutoSubmitText1": {
+        "message": "Envía el formulario automáticamente después de resolver la captcha."
+    },
+    "docsAutoSubmitText2": {
+        "message": "Úsalo con cuidado para evitar envíos repetidos."
+    },
+    "docsAfterDecisionAntibotTitle": {
+        "message": "Resolver después de AntiBot"
+    },
+    "docsRefreshPageTitle": {
+        "message": "Actualizar la página si falla la captcha"
+    },
+    "docsDeleteCookieTitle": {
+        "message": "Eliminar cookies de sesión al actualizar"
+    },
+    "docsOneCaptchaPerPageTitle": {
+        "message": "Resolver solo una captcha por página"
+    },
+    "docsSolverPanelTitle": {
+        "message": "Panel fijo de resolución"
+    },
+    "docsInterceptorRecaptchaTitle": {
+        "message": "Inyección de script reCaptcha"
+    },
+    "docsTimeoutsTitle": {
+        "message": "Tiempos de espera"
+    },
+    "docsTimeoutTokenText": {
+        "message": "Cuántos segundos esperar una respuesta al resolver la captcha."
+    },
+    "docsTimeoutNormalText": {
+        "message": "Cuántos segundos esperar una respuesta al resolver la captcha."
+    },
+    "docsAttemptsLimitTitle": {
+        "message": "Límite de intentos"
+    },
+    "docsAttemptsLimitText": {
+        "message": "Limita el número de intentos fallidos de resolución."
+    },
+    "docsResetSettingsTitle": {
+        "message": "Restablecer ajustes"
+    },
+    "docsResetSettingsText": {
+        "message": "Restablece todos los ajustes a valores predeterminados, conservando la API key."
+    },
+    "docsBlacklistTitle": {
+        "message": "Lista negra"
+    },
+    "docsBlacklistText": {
+        "message": "En esos dominios/URLs los scripts no se ejecutan y no se resuelven captchas."
+    },
+    "docsProxyTitle": {
+        "message": "Proxy"
+    },
+    "docsProxyText1": {
+        "message": "Se usa para resolver captchas. En la mayoría de casos no es necesario."
+    },
+    "docsProxyText2": {
+        "message": "Formato: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSiteRulesTitle": {
+        "message": "Reglas del sitio"
+    },
+    "docsSiteRulesText": {
+        "message": "Define métodos permitidos para URLs coincidentes. Se usa la primera coincidencia."
+    },
+    "docsScriptRulesTitle": {
+        "message": "Reglas de scripts"
+    },
+    "docsScriptRulesText": {
+        "message": "Inyecta un archivo JS si la URL coincide. Requiere \"Permitir scripts de usuario\"."
+    },
+    "docsWindowConfigTitle": {
+        "message": "Acceso a la configuración vía window"
+    },
+    "docsWindowConfigText": {
+        "message": "Si se indica un nombre de variable, la configuración estará disponible como window.<nombre>. Déjalo vacío para desactivar."
+    },
+    "docsMenuGeneral": {
+        "message": "Configuración general"
+    },
+    "docsMenuCaptchaTypes": {
+        "message": "Tipos de captcha (popup)"
+    },
+    "docsMenuDetailed": {
+        "message": "Configuración detallada"
+    },
+    "docsSettingEnablePlugin": {
+        "message": "Interruptor principal. Si está apagado, no se envían tareas."
+    },
+    "docsSettingAutoSubmitForms": {
+        "message": "Envía el formulario con la respuesta."
+    },
+    "docsSettingAfterDecisionAntibot": {
+        "message": "Inicia la resolución tras pasar AntiBot."
+    },
+    "docsSettingRefreshPage": {
+        "message": "Recarga si falla la resolución."
+    },
+    "docsSettingDeleteCookie": {
+        "message": "Limpia cookies antes de recargar."
+    },
+    "docsSettingOneCaptchaPerPage": {
+        "message": "Ignora otras captchas."
+    },
+    "docsSettingSolverPanel": {
+        "message": "Mueve el bloque de resolución a un panel fijo en la esquina inferior derecha."
+    },
+    "docsSettingInterceptorRecaptcha": {
+        "message": "Habilita interceptación; usar con precaución."
+    },
+    "docsSettingDefaultTimeoutToken": {
+        "message": "Cuántos segundos esperar una respuesta al resolver la captcha."
+    },
+    "docsSettingDefaultTimeout": {
+        "message": "Cuántos segundos esperar una respuesta al resolver la captcha."
+    },
+    "docsSettingAttemptsLimit": {
+        "message": "Limita el número de intentos fallidos de resolución."
+    },
+    "docsCaptchaTypesTitle": {
+        "message": "Tipos de captcha (popup)"
+    },
+    "docsCaptchaTypesIntro": {
+        "message": "Estos interruptores están en el popup y controlan qué tipos se detectan y resuelven."
+    },
+    "docsCaptchaHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — habilita hCaptcha."
+    },
+    "docsCaptchaHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — modo token."
+    },
+    "docsCaptchaHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — retos de imágenes/click."
+    },
+    "docsCaptchaRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — reCaptcha V2."
+    },
+    "docsCaptchaRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — reCaptcha V3."
+    },
+    "docsCaptchaTurnstile": {
+        "message": "<strong>Turnstile</strong> — Cloudflare Turnstile."
+    },
+    "docsCaptchaGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — Geetest."
+    },
+    "docsCaptchaSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — Yandex SmartCaptcha."
+    },
+    "docsCaptchaAmazon": {
+        "message": "<strong>Amazon</strong> — Amazon/AWS WAF."
+    },
+    "docsCaptchaTencent": {
+        "message": "<strong>Tencent</strong> — Tencent."
+    },
+    "docsCaptchaYidun": {
+        "message": "<strong>Yidun</strong> — Yidun."
+    },
+    "docsCaptchaCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — CaptchaFox."
+    },
+    "docsCaptchaAntiBot": {
+        "message": "<strong>AntiBot</strong> — AntiBot."
+    },
+    "docsCaptchaIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — IconCaptcha."
+    },
+    "docsCaptchapCaptcha": {
+        "message": "<strong>pCaptcha</strong> — pCaptcha."
+    },
+    "docsCaptchaNormal": {
+        "message": "<strong>Imágenes</strong> — captchas de texto en imágenes."
+    },
+    "docsCaptchaFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — FaucetPay."
+    },
+    "docsCaptchaUpside": {
+        "message": "<strong>Upside-Down</strong> — texto invertido."
+    },
+    "docsSettingBlacklist": {
+        "message": "Dominios/URLs separados por comas donde la extensión se desactiva."
+    },
+    "docsSettingBlacklistExample": {
+        "message": "Ejemplo: <strong>example.com, https://site.com/path</strong>."
+    },
+    "docsSettingProxy": {
+        "message": "Se usa para resolver captchas. En la mayoría de casos no es necesario."
+    },
+    "docsSettingProxyFields": {
+        "message": "Formato: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSettingSiteRules": {
+        "message": "Deja solo los métodos necesarios y elimina el resto. Puedes indicar varias URLs separadas por comas."
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "Ejemplo: <strong>example.com, site.com/pay</strong> — deja solo <strong>reCaptcha V2</strong>. Se usa la primera coincidencia."
+    },
+    "docsSettingScriptRules": {
+        "message": "Inyecta tu archivo JS cuando la URL contiene un patrón. Puedes indicar varias URLs separadas por comas."
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "Pasos:<br>1) crea un archivo <strong>.js</strong> con tu código,<br>2) súbelo a la regla,<br>3) indica parte de la URL (varias separadas por comas).<br>Ejemplo de URL: <strong>site.com/pay, example.com</strong> — el script se ejecutará en todas las páginas con esos fragmentos.<br>Ejemplo de código:<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('Script iniciado: ' + location.href);\n}, 2000);</code></pre><strong>Activa \"Permitir scripts de usuario\"</strong>."
+    }
+}

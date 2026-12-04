@@ -1,0 +1,57 @@
+CaptchaProcessors.register({
+    captchaType: "turnstile",
+    canBeProcessed: function(widget, config){
+        if(!config.solveTurnstile){return false;}
+		if(!widget.sitekey){return false;}
+        return true;
+    },
+    attachButton: function(widget, config, button){
+        let helper = this.getHelper(widget);
+        if (helper.find('.captcha-solver').length !== 0){
+            return;
+        }
+        button.css({
+            width: helper.outerWidth() + "px"
+        });
+        button[0].dataset.disposable = true;
+        helper.append(button);
+    },
+    getParams: function(widget, config){
+        return {
+            method: "turnstile",
+            url: location.href,
+            sitekey: widget.sitekey,
+            pageurl: widget.pageurl,
+            data: widget.data,
+            pagedata: widget.pagedata,
+            action: widget.action,
+            userAgent: navigator.userAgent,
+        };
+    },
+    onSolved: function(widget, answer){
+        let helper = this.getHelper(widget);
+        this.setValueInput(helper, 'input[name="cf-turnstile-response"]', answer);
+        this.setValueInput(helper, 'input[name="g-recaptcha-response"]', answer);
+		$(`<div class="mb-turnstile-helper"><input type="hidden" name="token"></div>`).appendTo(helper);
+		document.querySelector(".mb-turnstile-helper input").value = answer;
+		let injScript = document.createElement('script');
+		injScript.src = chrome.runtime.getURL("content/captcha/turnstile/validate.js");
+		document.body.append(injScript);
+    },
+    setValueInput(helper, name, answer){
+        const input = helper.find(name);
+        if(input && input.length){
+            input.val(answer);
+        }
+    },
+    getForm: function(widget){
+        return this.getHelper(widget).closest("form");
+    },
+    getCallback: function(widget){
+        return null;
+    },
+    getHelper: function(widget){
+        let container = $(`#${widget.inputId}`);
+        return container.parent();
+    },
+});

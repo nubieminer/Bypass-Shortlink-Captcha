@@ -1,0 +1,351 @@
+{
+    "accountSettings": {
+        "message": "إعدادات الحساب:"
+    },
+    "accountSuccessfullyConnected": {
+        "message": "تم توصيل الحساب بنجاح!"
+    },
+    "apiKey": {
+        "message": "مفتاح واجهة برمجة التطبيقات:"
+    },
+    "autoSubmitNoRules": {
+        "message": "لم يتم إضافة أي قواعد حتى الآن..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "blackListDomain": {
+        "message": "القائمة السوداء URL"
+    },
+    "cancel": {
+        "message": "إلغاء"
+    },
+    "clickDescription": {
+        "message": "أدخل قائمة بالمجالات التي يجب تعطيل سكريبتات الإضافة فيها، وهي مطلوبة بشكل أساسي للتحقق المؤسسي. يرجى ملاحظة أن عمليات التحقق الأخرى في هذا المجال لن تعمل."
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "قائمة نطاقات Enterprise hCaptcha"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "أدخل قائمة النطاقات أو عناوين URL التي يجب حل Enterprise hCaptcha لها."
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "إعدادات النقر"
+    },
+    "connect": {
+        "message": "اتصال"
+    },
+    "contactUs": {
+        "message": "اسمحوا لنا أن نعرف: <a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">إنشاء حساب</a> للحصول عليه.",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "تأخير"
+    },
+    "delete": {
+        "message": "إزالة"
+    },
+    "doNotHaveApiKey": {
+        "message": "لا مفتاح أبي?"
+    },
+    "edit": {
+        "message": "لتغيير"
+    },
+    "enablePlugin": {
+        "message": "تشغيل"
+    },
+    "enabledSolveAutomatically": {
+        "message": "حلها تلقائيا"
+    },
+    "enabledDecisionAntibot": {
+        "message": "حل كلمة التحقق بعد نجاح أنتيبوت"
+    },
+    "enabledOneCaptcha": {
+        "message": "حل كلمة التحقق واحدة فقط لكل صفحة"
+    },
+    "solverPanelPinned": {
+        "message": "لوحة الحل في أسفل اليمين"
+    },
+    "enabledrefreshPage": {
+        "message": "قم بتحديث الصفحة إذا تعذر حل كلمة التحقق"
+    },
+    "enabledDeleteCoockie": {
+        "message": "حذف ملفات تعريف ارتباط الجلسة عند تحديث الصفحة"
+    },
+    "extDescription": {
+        "message": "هذا البرنامج المساعد يساعد على حل كبتشاس على صفحات الموقع."
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "الإعدادات العامة:"
+    },
+    "haveAnyQuestions": {
+        "message": "هل لديك أي أسئلة / اقتراحات?"
+    },
+    "ifErrorRepeat": {
+        "message": "في حالة حدوث خطأ ، كرر"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "قائمة المجالات"
+    },
+    "login": {
+        "message": "أدخل"
+    },
+    "logout": {
+        "message": "خروج"
+    },
+    "manualLink": {
+        "message": "الوثائق"
+    },
+    "markAsCaptchaSource": {
+        "message": "حل كلمة التحقق هذه"
+    },
+    "minScore": {
+        "message": "مين. النتيجة:"
+    },
+    "normalManual": {
+        "message": "تم حفظ موقع صورة كلمة التحقق. الآن حدد الحقل حيث لإدراج الاستجابة."
+    },
+    "optionsPageTitle": {
+        "message": "إعدادات تمديد مولتيبوت"
+    },
+    "proxySettings": {
+        "message": "إعدادات الوكيل"
+    },
+    "proxyType": {
+        "message": "نوع الوكيل"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "أدخل الإجابة على كلمة التحقق هنا"
+    },
+    "save": {
+        "message": "حفظ"
+    },
+    "seconds": {
+        "message": "ثواني"
+    },
+    "settingsLink": {
+        "message": "الإعدادات"
+    },
+    "solveWith2Captcha": {
+        "message": "حل "
+    },
+    "solved": {
+        "message": "تم حلها!"
+    },
+    "solving": {
+        "message": "يتم حلها..."
+    },
+    "submitFormsAutomatically": {
+        "message": "إرسال النماذج تلقائيا"
+    },
+    "times": {
+        "message": "مرة واحدة"
+    },
+    "useProxy": {
+        "message": "استخدام البروكسي"
+    },
+    "showExamplesBtn": {
+        "message": "عرض الأمثلة"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. النقر على العنصر بمعرف \"login-button\""
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. تصفح DOM:"
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. تنفيذ الدالة المحددة مسبقاً:"
+    },
+    "hcaptchabase64Attempts": {
+        "message": "عدد المحاولات لحل hCaptcha Click"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "حقن سكريبت ReCaptcha (استخدم بحذر)"
+    },
+    "defaultTimeoutToken": {
+        "message": "وقت انتظار حل رمز التحقق (ثانية)"
+    },
+    "defaultTimeout": {
+        "message": "وقت انتظار حل كلمات التحقق العادية (ثانية)"
+    },
+    "reviews": {
+        "message": "من فضلك، اترك تعليقًا"
+    },
+    "enabledHumanMove": {
+        "message": "الحصول على مسار حركة الماوس"
+    },
+    "enabledVisualMove": {
+        "message": "تصور حركة الماوس"
+    },
+    "resetSettingsTitle": {
+        "message": "إعادة ضبط الإعدادات"
+    },
+    "resetSettingsAction": {
+        "message": "إعادة ضبط"
+    },
+    "resetSettingsConfirm": {
+        "message": "هل تريد إعادة ضبط جميع الإعدادات إلى الافتراضي؟"
+    },
+    "resetSettingsDone": {
+        "message": "تمت إعادة ضبط الإعدادات."
+    },
+    "siteRulesTitle": {
+        "message": "قواعد الموقع"
+    },
+    "siteRulesDescription": {
+        "message": "تفعيل الطرق المحددة فقط لعناوين URL المطابقة. يمكنك إدخال عدة عناوين مفصولة بفواصل."
+    },
+    "siteRulesCreate": {
+        "message": "إنشاء قاعدة"
+    },
+    "siteRulesUrl": {
+        "message": "URL (يتضمن)"
+    },
+    "siteRulesMethods": {
+        "message": "الطرق"
+    },
+    "siteRulesEmpty": {
+        "message": "لا توجد قواعد للموقع بعد..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "يرجى حفظ أو إلغاء القاعدة المفتوحة أولاً!"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "URL مطلوب!"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "يرجى اختيار طريقة واحدة على الأقل!"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "حذف قاعدة"
+    },
+    "scriptRulesTitle": {
+        "message": "قواعد السكربت"
+    },
+    "scriptRulesDescription": {
+        "message": "حقن ملف JS عند تطابق عنوان URL. يمكنك إدخال عدة عناوين مفصولة بفواصل. فعِّل \"السماح بنصوص المستخدم\" في chrome://extensions."
+    },
+    "scriptRulesCreate": {
+        "message": "إنشاء قاعدة"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "ملف JS"
+    },
+    "scriptRulesFileHint": {
+        "message": "الملف الحالي:"
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "يرجى حفظ أو إلغاء القاعدة المفتوحة أولاً!"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "URL مطلوب!"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "مطلوب ملف JS!"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "فعّل \"السماح بنصوص المستخدم\" في chrome://extensions وإلا فلن يعمل السكربت."
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "تعذر حفظ الملف!"
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "حذف قاعدة"
+    },
+    "scriptRulesEditCode": {
+        "message": "الكود"
+    },
+    "windowConfigTitle": {
+        "message": "الوصول للإعدادات عبر window"
+    },
+    "windowConfigDescription": {
+        "message": "إذا تم إدخال اسم، ستكون الإعدادات متاحة كـ window.<name>. اتركه فارغاً لتعطيل الحقن."
+    },
+    "windowConfigNameLabel": {
+        "message": "اسم المتغير"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "مثال: TertuyulConfig"
+    },
+    "scriptEditorTitle": {
+        "message": "محرر السكربت"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "الملف"
+    },
+    "scriptEditorValidate": {
+        "message": "تحقق"
+    },
+    "scriptEditorValidateOk": {
+        "message": "لا توجد أخطاء."
+    },
+    "scriptEditorValidateFail": {
+        "message": "خطأ:"
+    },
+    "scriptEditorLoadError": {
+        "message": "لم يتم العثور على الكود. الصقه هنا واحفظ."
+    },
+    "scriptEditorSaveError": {
+        "message": "تعذر حفظ الكود."
+    },
+    "scriptEditorSaved": {
+        "message": "تم حفظ الكود."
+    },
+    "docsResetSettingsTitle": {
+        "message": "إعادة ضبط الإعدادات"
+    },
+    "docsResetSettingsText": {
+        "message": "يعيد جميع الإعدادات إلى الافتراضي مع الاحتفاظ بمفتاح API."
+    },
+    "docsWindowConfigTitle": {
+        "message": "الوصول للإعدادات عبر window"
+    },
+    "docsWindowConfigText": {
+        "message": "إذا تم تحديد اسم متغير، ستكون الإعدادات متاحة كـ window.<name>. اتركه فارغاً لتعطيل ذلك."
+    },
+    "docsSettingSiteRules": {
+        "message": "اترك فقط الطرق المطلوبة واحذف الباقي. يمكنك إدخال عدة عناوين مفصولة بفواصل."
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "مثال: <strong>example.com, site.com/pay</strong> — اترك فقط <strong>reCaptcha V2</strong>. تُستخدم أول مطابقة."
+    },
+    "docsSettingScriptRules": {
+        "message": "حقن ملف JS عند احتواء URL على نمط. يمكنك إدخال عدة عناوين مفصولة بفواصل."
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "الخطوات:<br>1) أنشئ ملف <strong>.js</strong> يحتوي على الكود،<br>2) ارفعه إلى القاعدة،<br>3) أدخل جزء URL (يمكن عدة قيم مفصولة بفواصل).<br>مثال URL: <strong>site.com/pay, example.com</strong> — سيعمل السكربت على كل الصفحات التي تحتوي هذه الأجزاء.<br>مثال كود:<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('تم تشغيل السكربت: ' + location.href);\n}, 2000);</code></pre><strong>يجب تفعيل \"السماح بنصوص المستخدم\"</strong>."
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Shortlink</title>
+<style>
+  html,body{margin:0;height:100%;background:#0a0e16;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#e9ecf5}
+  .wrap{height:100%;display:flex;align-items:center;justify-content:center}
+  .card{width:360px;max-width:92vw;background:linear-gradient(180deg,#171d30,#111624);border:1px solid #2b3550;border-radius:16px;padding:26px 24px 22px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+  .brand{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#6ea8ff;margin-bottom:14px;opacity:.9}
+  .logoWrap{position:relative;width:64px;height:64px;margin:0 auto 14px}
+  .logoWrap img{position:absolute;inset:0;margin:auto;width:44px;height:44px;object-fit:contain;border-radius:10px}
+  .spin{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(110,168,255,.18);border-top-color:#6ea8ff;animation:sp .85s linear infinite;box-sizing:border-box}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .status{font-size:15px;font-weight:600;color:#cfd8e6;margin-bottom:6px}
+  .count{font-size:40px;font-weight:800;color:#6ea8ff;margin-bottom:10px;letter-spacing:1px;line-height:1.1}
+  .barwrap{height:6px;border-radius:4px;background:#232b40;overflow:hidden;margin:6px 0 12px}
+  .bar{height:100%;width:0%;background:linear-gradient(90deg,#3b82f6,#6ea8ff);transition:width .25s linear}
+  .sub{font-size:12px;color:#8b96a8;line-height:1.5;word-break:break-all}
+  .url{display:none;margin-top:8px;font-size:11px;color:#6ea8ff;text-decoration:underline;word-break:break-all;cursor:pointer}
+  .actions{display:none;gap:8px;margin-top:14px;justify-content:center;flex-wrap:wrap}
+  button{cursor:pointer;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600}
+  .primary{border:1px solid #3b82f6;background:#2563eb;color:#fff}
+  .secondary{border:1px solid #2f3a5c;background:#1a2136;color:#cfd8e6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="brand">tertuyul</div>
+    <div class="logoWrap"><div class="spin" id="spin"></div><img id="logo"></div>
+    <div class="status" id="status">Solving shortlink…</div>
+    <div class="count" id="count"></div>
+    <div class="barwrap"><div class="bar" id="bar"></div></div>
+    <div class="sub" id="sub">Elapsed 0s</div>
+    <a class="url" id="url" target="_blank" rel="noopener"></a>
+    <div class="actions" id="actions"></div>
+  </div>
+</div>
+<script src="/common/config.js"></script>
+<script src="/common/api.js"></script>
+<script src="/content/shortlink_gate.js"></script>
+</body>
+</html>

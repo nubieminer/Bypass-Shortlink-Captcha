@@ -1,0 +1,753 @@
+{
+    "accountSettings": {
+        "message": "账户设置："
+    },
+    "accountSuccessfullyConnected": {
+        "message": "账户连接成功！"
+    },
+    "apiKey": {
+        "message": "API密钥："
+    },
+    "autoSubmitNoRules": {
+        "message": "尚未添加规则..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "blackListDomain": {
+        "message": "URL黑名单"
+    },
+    "cancel": {
+        "message": "取消"
+    },
+    "clickDescription": {
+        "message": "输入需要禁用扩展脚本的域名或 URL 列表。该域名上的验证码将不会被解决。"
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "Enterprise hCaptcha 域名列表"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "输入需要使用 Enterprise hCaptcha 进行识别的域名或 URL 列表。"
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "点击设置"
+    },
+    "connect": {
+        "message": "连接"
+    },
+    "contactUs": {
+        "message": "联系我们：<a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">创建账户</a> 以获取。",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "延迟"
+    },
+    "delete": {
+        "message": "删除"
+    },
+    "doNotHaveApiKey": {
+        "message": "没有API密钥？"
+    },
+    "edit": {
+        "message": "编辑"
+    },
+    "enablePlugin": {
+        "message": "启用"
+    },
+    "pluginToggleOn": {
+        "message": "开"
+    },
+    "pluginToggleOff": {
+        "message": "关"
+    },
+    "captchaTokensTitle": {
+        "message": "Token"
+    },
+    "captchaClicksTitle": {
+        "message": "点击"
+    },
+    "enabledSolveAutomatically": {
+        "message": "自动解决"
+    },
+    "enabledDecisionAntibot": {
+        "message": "成功通过AntiBot后解决验证码"
+    },
+    "enabledOneCaptcha": {
+        "message": "每页只解决一个验证码"
+    },
+    "solverPanelPinned": {
+        "message": "右下角固定解答面板"
+    },
+    "enabledrefreshPage": {
+        "message": "如果无法解决验证码，刷新页面"
+    },
+    "enabledDeleteCoockie": {
+        "message": "更新页面时删除会话cookie"
+    },
+    "extDescription": {
+        "message": "Tertuyul求解器插件允许您自动解决在任何网页上找到的验证码"
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "常规设置："
+    },
+    "resetSettingsTitle": {
+        "message": "重置设置"
+    },
+    "resetSettingsAction": {
+        "message": "重置"
+    },
+    "resetSettingsConfirm": {
+        "message": "将所有设置重置为默认值？"
+    },
+    "resetSettingsDone": {
+        "message": "设置已重置。"
+    },
+    "detailedSettings": {
+        "message": "详细设置："
+    },
+    "siteRulesTitle": {
+        "message": "站点规则"
+    },
+    "siteRulesDescription": {
+        "message": "仅为匹配的 URL 启用所选方法。可用英文逗号分隔多个 URL。"
+    },
+    "siteRulesCreate": {
+        "message": "创建规则"
+    },
+    "siteRulesUrl": {
+        "message": "URL（包含）"
+    },
+    "siteRulesMethods": {
+        "message": "方法"
+    },
+    "siteRulesEmpty": {
+        "message": "暂无站点规则..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "请先保存或取消已打开的规则！"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "URL 为必填！"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "请至少选择一个方法！"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "删除规则"
+    },
+    "scriptRulesTitle": {
+        "message": "脚本规则"
+    },
+    "scriptRulesDescription": {
+        "message": "URL 匹配时注入 JS 文件。可用英文逗号分隔多个 URL。请在 chrome://extensions 中开启“允许用户脚本”。"
+    },
+    "windowConfigTitle": {
+        "message": "通过 window 访问设置"
+    },
+    "windowConfigDescription": {
+        "message": "填写名称后，设置将作为 window.<名称> 可访问。留空则不注入。"
+    },
+    "windowConfigNameLabel": {
+        "message": "变量名"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "例如：TertuyulConfig"
+    },
+    "scriptRulesCreate": {
+        "message": "创建规则"
+    },
+    "scriptRulesEditCode": {
+        "message": "代码"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "JS 文件"
+    },
+    "scriptRulesFileHint": {
+        "message": "当前文件："
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "请先保存或取消已打开的规则！"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "URL 为必填！"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "需要 JS 文件！"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "请在 chrome://extensions 中开启“允许用户脚本”，否则脚本无法运行。"
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "保存文件失败！"
+    },
+    "scriptEditorTitle": {
+        "message": "脚本编辑器"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "文件"
+    },
+    "scriptEditorValidate": {
+        "message": "检查"
+    },
+    "scriptEditorValidateOk": {
+        "message": "未发现错误。"
+    },
+    "scriptEditorValidateFail": {
+        "message": "错误："
+    },
+    "scriptEditorLoadError": {
+        "message": "未找到代码。请粘贴后保存。"
+    },
+    "scriptEditorSaveError": {
+        "message": "无法保存代码。"
+    },
+    "scriptEditorSaved": {
+        "message": "代码已保存。"
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "删除规则"
+    },
+    "blackListTitle": {
+        "message": "黑名单管理"
+    },
+    "proxyHost": {
+        "message": "IP/Host"
+    },
+    "proxyPort": {
+        "message": "端口"
+    },
+    "proxyLogin": {
+        "message": "登录"
+    },
+    "proxyPassword": {
+        "message": "密码"
+    },
+    "haveAnyQuestions": {
+        "message": "有任何问题/建议？"
+    },
+    "ifErrorRepeat": {
+        "message": "如果发生错误，请重试"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "域名列表"
+    },
+    "login": {
+        "message": "登录"
+    },
+    "logout": {
+        "message": "登出"
+    },
+    "manualLink": {
+        "message": "手册"
+    },
+    "markAsCaptchaSource": {
+        "message": "标记为验证码来源"
+    },
+    "minScore": {
+        "message": "最低分数："
+    },
+    "normalManual": {
+        "message": "验证码图片位置已保存。现在，请选择放置答案的位置。"
+    },
+    "optionsPageTitle": {
+        "message": "Tertuyul扩展设置"
+    },
+    "proxySettings": {
+        "message": "代理设置"
+    },
+    "proxySettingsDescription": {
+        "message": "该代理将用于验证码解答请求。"
+    },
+    "proxyType": {
+        "message": "代理类型"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "在此输入验证码答案"
+    },
+    "save": {
+        "message": "保存"
+    },
+    "seconds": {
+        "message": "秒"
+    },
+    "settingsLink": {
+        "message": "设置"
+    },
+    "solveWith2Captcha": {
+        "message": "使用 "
+    },
+    "solved": {
+        "message": "已解决！"
+    },
+    "solving": {
+        "message": "正在解决..."
+    },
+    "submitFormsAutomatically": {
+        "message": "自动提交表单"
+    },
+    "times": {
+        "message": "次"
+    },
+    "useProxy": {
+        "message": "使用代理"
+    },
+    "showExamplesBtn": {
+        "message": "显示示例"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. 点击ID为\"login-button\"的元素"
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. 遍历DOM："
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. 执行预定义函数："
+    },
+    "hcaptchabase64Attempts": {
+        "message": "解决 hCaptcha Click 的尝试次数"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "ReCaptcha脚本注入（谨慎使用）"
+    },
+    "defaultTimeoutToken": {
+        "message": "验证码令牌解决等待时间（秒）"
+    },
+    "defaultTimeout": {
+        "message": "普通验证码解决等待时间（秒）"
+    },
+    "attemptsLimit": {
+        "message": "解决验证码的尝试次数"
+    },
+    "reviews": {
+        "message": "请留下评论"
+    },
+    "enabledHumanMove": {
+        "message": "获取鼠标移动轨迹"
+    },
+    "enabledVisualMove": {
+        "message": "鼠标移动可视化"
+    },
+    "topUpBalance": {
+        "message": "Top up"
+    },
+    "docsPageTitle": {
+        "message": "文档"
+    },
+    "docsIntro": {
+        "message": "扩展所有设置的完整说明。"
+    },
+    "docsAccountTitle": {
+        "message": "账号"
+    },
+    "docsGeneralTitle": {
+        "message": "常规设置"
+    },
+    "docsCaptchaTitle": {
+        "message": "解题方式"
+    },
+    "docsDetailedTitle": {
+        "message": "详细设置"
+    },
+    "docsApiKey": {
+        "message": "<strong>API 密钥</strong> — 用于连接账号并使用服务。"
+    },
+    "docsEnablePlugin": {
+        "message": "<strong>开/关</strong> — 启用或禁用扩展。"
+    },
+    "docsAutoSubmitForms": {
+        "message": "<strong>自动提交表单</strong> — 验证码解决后自动提交表单。"
+    },
+    "docsAfterDecisionAntibot": {
+        "message": "<strong>AntiBot 成功后解题</strong> — AntiBot 通过后开始解题。"
+    },
+    "docsRefreshPage": {
+        "message": "<strong>出错时刷新页面</strong> — 验证码未解决则刷新页面。"
+    },
+    "docsDeleteCookie": {
+        "message": "<strong>刷新时删除会话 Cookie</strong> — 刷新前清除会话 Cookie。"
+    },
+    "docsOneCaptchaPerPage": {
+        "message": "<strong>每页只解一个验证码</strong> — 忽略页面其他验证码。"
+    },
+    "docsInterceptorRecaptcha": {
+        "message": "<strong>reCaptcha 脚本注入</strong> — 启用 reCaptcha 拦截（谨慎使用）。"
+    },
+    "docsDefaultTimeoutToken": {
+        "message": "<strong>令牌解题超时</strong> — reCAPTCHA/hCaptcha 令牌超时。"
+    },
+    "docsDefaultTimeout": {
+        "message": "<strong>普通验证码超时</strong> — 图像/点击验证码超时。"
+    },
+    "docsAttemptsLimit": {
+        "message": "<strong>尝试次数限制</strong> — 每个控件最大尝试次数。"
+    },
+    "docsSolveHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — 启用 hCaptcha 解题。"
+    },
+    "docsHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — 标准令牌模式。"
+    },
+    "docsHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — 点击/图片挑战解题。"
+    },
+    "docsSolveRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — 启用 reCaptcha V2 解题。"
+    },
+    "docsSolveRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — 启用 reCaptcha V3 解题。"
+    },
+    "docsSolveTurnstile": {
+        "message": "<strong>Turnstile</strong> — 启用 Cloudflare Turnstile 解题。"
+    },
+    "docsSolveGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — 启用 Geetest 解题。"
+    },
+    "docsSolveSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — 启用 Yandex SmartCaptcha 解题。"
+    },
+    "docsSolveAmazon": {
+        "message": "<strong>Amazon</strong> — 启用 Amazon/AWS WAF 解题。"
+    },
+    "docsSolveTencent": {
+        "message": "<strong>Tencent</strong> — 启用 Tencent 解题。"
+    },
+    "docsSolveYidun": {
+        "message": "<strong>Yidun</strong> — 启用 Yidun 解题。"
+    },
+    "docsSolveCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — 启用 CaptchaFox 解题。"
+    },
+    "docsSolveAntiBot": {
+        "message": "<strong>AntiBot</strong> — 启用 AntiBot 解题。"
+    },
+    "docsSolveIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — 启用 IconCaptcha 解题。"
+    },
+    "docsSolvepCaptcha": {
+        "message": "<strong>pCaptcha</strong> — 启用 pCaptcha 解题。"
+    },
+    "docsSolveNormal": {
+        "message": "<strong>图片</strong> — 识别图像文字验证码。"
+    },
+    "docsSolveFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — 启用 FaucetPay 解题。"
+    },
+    "docsSolveUpside": {
+        "message": "<strong>Upside-Down</strong> — 启用 Upside-Down 解题。"
+    },
+    "docsBlackList": {
+        "message": "<strong>黑名单</strong> — 对指定域名/URL 禁用扩展脚本。"
+    },
+    "docsProxy": {
+        "message": "<strong>代理</strong> — 会随解题请求发送。"
+    },
+    "docsSiteRules": {
+        "message": "<strong>站点规则</strong> — 为匹配的 URL 选择解题方法。"
+    },
+    "docsScriptRules": {
+        "message": "<strong>脚本规则</strong> — 在匹配 URL 时注入 JS 文件（需在 chrome://extensions 中开启“允许用户脚本”）。"
+    },
+    "docsMenuAbout": {
+        "message": "关于"
+    },
+    "docsMenuApiKey": {
+        "message": "API 密钥"
+    },
+    "docsMenuEnablePlugin": {
+        "message": "开/关"
+    },
+    "docsMenuSolveAutomatically": {
+        "message": "自动解题"
+    },
+    "docsMenuAutoSubmit": {
+        "message": "自动提交"
+    },
+    "docsMenuTimeouts": {
+        "message": "超时"
+    },
+    "docsMenuAttemptsLimit": {
+        "message": "尝试次数"
+    },
+    "docsMenuBlacklist": {
+        "message": "黑名单"
+    },
+    "docsMenuProxy": {
+        "message": "代理"
+    },
+    "docsMenuSiteRules": {
+        "message": "站点规则"
+    },
+    "docsMenuScriptRules": {
+        "message": "脚本规则"
+    },
+    "docsAboutTitle": {
+        "message": "关于"
+    },
+    "docsAboutText1": {
+        "message": "Tertuyul Solver & Bypass 是一个强大的自动化工具，可在页面上检测验证码并运行你的脚本。"
+    },
+    "docsAboutText2": {
+        "message": "它会通过你的账号发送验证码进行解答，自动填入结果，并允许通过规则和用户脚本控制行为。"
+    },
+    "docsApiKeyTitle": {
+        "message": "API 密钥"
+    },
+    "docsApiKeyText": {
+        "message": "用于连接账号，可在个人中心获取。"
+    },
+    "docsEnablePluginTitle": {
+        "message": "开/关"
+    },
+    "docsEnablePluginText": {
+        "message": "完全启用或禁用扩展。"
+    },
+    "docsSolveAutomaticallyTitle": {
+        "message": "自动解题"
+    },
+    "docsSolveAutomaticallyText": {
+        "message": "仅开启需要自动解题的类型。"
+    },
+    "docsSolveAutomaticallyList": {
+        "message": "<ul><li>关闭：页面显示手动解题按钮。</li><li>开启：自动发送解题请求。</li></ul>"
+    },
+    "docsAutoSubmitTitle": {
+        "message": "自动提交表单"
+    },
+    "docsAutoSubmitText1": {
+        "message": "验证码解决后自动提交表单。"
+    },
+    "docsAutoSubmitText2": {
+        "message": "谨慎使用，避免校验失败重复提交。"
+    },
+    "docsAfterDecisionAntibotTitle": {
+        "message": "AntiBot 通过后再解题"
+    },
+    "docsRefreshPageTitle": {
+        "message": "解题失败时刷新页面"
+    },
+    "docsDeleteCookieTitle": {
+        "message": "刷新时删除会话 Cookie"
+    },
+    "docsOneCaptchaPerPageTitle": {
+        "message": "每页仅解一道验证码"
+    },
+    "docsSolverPanelTitle": {
+        "message": "固定解答面板"
+    },
+    "docsInterceptorRecaptchaTitle": {
+        "message": "reCaptcha 脚本注入"
+    },
+    "docsTimeoutsTitle": {
+        "message": "超时"
+    },
+    "docsTimeoutTokenText": {
+        "message": "解题时等待响应的秒数。"
+    },
+    "docsTimeoutNormalText": {
+        "message": "解题时等待响应的秒数。"
+    },
+    "docsAttemptsLimitTitle": {
+        "message": "尝试次数"
+    },
+    "docsAttemptsLimitText": {
+        "message": "限制解题失败的次数。"
+    },
+    "docsResetSettingsTitle": {
+        "message": "重置设置"
+    },
+    "docsResetSettingsText": {
+        "message": "将所有设置重置为默认值，同时保留 API Key。"
+    },
+    "docsBlacklistTitle": {
+        "message": "黑名单"
+    },
+    "docsBlacklistText": {
+        "message": "这些域名/URL 不运行脚本，也不会解题。"
+    },
+    "docsProxyTitle": {
+        "message": "代理"
+    },
+    "docsProxyText1": {
+        "message": "用于解题，大多数情况下不需要代理。"
+    },
+    "docsProxyText2": {
+        "message": "格式：<strong>type://login:pass@host:port</strong>。"
+    },
+    "docsSiteRulesTitle": {
+        "message": "站点规则"
+    },
+    "docsSiteRulesText": {
+        "message": "为匹配的 URL 指定方法，使用第一条匹配。"
+    },
+    "docsScriptRulesTitle": {
+        "message": "脚本规则"
+    },
+    "docsScriptRulesText": {
+        "message": "匹配 URL 时注入 JS 文件，需要开启“允许用户脚本”。"
+    },
+    "docsWindowConfigTitle": {
+        "message": "通过 window 访问设置"
+    },
+    "docsWindowConfigText": {
+        "message": "如果设置变量名，页面可通过 window.<名称> 访问设置。留空则不启用。"
+    },
+    "docsMenuGeneral": {
+        "message": "常规设置"
+    },
+    "docsMenuCaptchaTypes": {
+        "message": "验证码类型（弹窗）"
+    },
+    "docsMenuDetailed": {
+        "message": "详细设置"
+    },
+    "docsSettingEnablePlugin": {
+        "message": "总开关，关闭后不发送解题任务。"
+    },
+    "docsSettingAutoSubmitForms": {
+        "message": "解题后提交包含验证码答案的表单。"
+    },
+    "docsSettingAfterDecisionAntibot": {
+        "message": "通过 AntiBot 后才开始解题。"
+    },
+    "docsSettingRefreshPage": {
+        "message": "解题失败时刷新页面。"
+    },
+    "docsSettingDeleteCookie": {
+        "message": "刷新前清理会话 Cookie。"
+    },
+    "docsSettingOneCaptchaPerPage": {
+        "message": "忽略其他验证码。"
+    },
+    "docsSettingSolverPanel": {
+        "message": "将解答块移动到右下角固定面板，始终可见。"
+    },
+    "docsSettingInterceptorRecaptcha": {
+        "message": "启用拦截（谨慎使用）。"
+    },
+    "docsSettingDefaultTimeoutToken": {
+        "message": "解题时等待响应的秒数。"
+    },
+    "docsSettingDefaultTimeout": {
+        "message": "解题时等待响应的秒数。"
+    },
+    "docsSettingAttemptsLimit": {
+        "message": "限制解题失败的次数。"
+    },
+    "docsCaptchaTypesTitle": {
+        "message": "验证码类型（弹窗）"
+    },
+    "docsCaptchaTypesIntro": {
+        "message": "这些开关在弹窗中，用于选择检测与解题的类型。"
+    },
+    "docsCaptchaHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — 启用 hCaptcha。"
+    },
+    "docsCaptchaHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — 令牌模式。"
+    },
+    "docsCaptchaHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — 图片/点击挑战。"
+    },
+    "docsCaptchaRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — reCaptcha V2。"
+    },
+    "docsCaptchaRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — reCaptcha V3。"
+    },
+    "docsCaptchaTurnstile": {
+        "message": "<strong>Turnstile</strong> — Cloudflare Turnstile。"
+    },
+    "docsCaptchaGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — Geetest。"
+    },
+    "docsCaptchaSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — Yandex SmartCaptcha。"
+    },
+    "docsCaptchaAmazon": {
+        "message": "<strong>Amazon</strong> — Amazon/AWS WAF。"
+    },
+    "docsCaptchaTencent": {
+        "message": "<strong>Tencent</strong> — Tencent。"
+    },
+    "docsCaptchaYidun": {
+        "message": "<strong>Yidun</strong> — Yidun。"
+    },
+    "docsCaptchaCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — CaptchaFox。"
+    },
+    "docsCaptchaAntiBot": {
+        "message": "<strong>AntiBot</strong> — AntiBot。"
+    },
+    "docsCaptchaIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — IconCaptcha。"
+    },
+    "docsCaptchapCaptcha": {
+        "message": "<strong>pCaptcha</strong> — pCaptcha。"
+    },
+    "docsCaptchaNormal": {
+        "message": "<strong>图片</strong> — 文字图片验证码。"
+    },
+    "docsCaptchaFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — FaucetPay。"
+    },
+    "docsCaptchaUpside": {
+        "message": "<strong>Upside-Down</strong> — 倒置文字验证码。"
+    },
+    "docsSettingBlacklist": {
+        "message": "逗号分隔的域名/URL，扩展会在这些站点被禁用。"
+    },
+    "docsSettingBlacklistExample": {
+        "message": "示例：<strong>example.com, https://site.com/path</strong>。"
+    },
+    "docsSettingProxy": {
+        "message": "用于解题，大多数情况下不需要代理。"
+    },
+    "docsSettingProxyFields": {
+        "message": "格式：<strong>type://login:pass@host:port</strong>。"
+    },
+    "docsSettingSiteRules": {
+        "message": "仅保留需要的方法，其他删除。可用英文逗号分隔多个 URL。"
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "示例：<strong>example.com, site.com/pay</strong> — 仅保留 <strong>reCaptcha V2</strong>。使用第一条匹配。"
+    },
+    "docsSettingScriptRules": {
+        "message": "当 URL 包含模式时注入你的 JS 文件。可用英文逗号分隔多个 URL。"
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "步骤：<br>1) 创建包含代码的 <strong>.js</strong> 文件，<br>2) 上传到规则，<br>3) 填写 URL 片段（可用英文逗号分隔多个）。<br>示例 URL：<strong>site.com/pay, example.com</strong> — 脚本会在包含这些片段的页面运行。<br>示例代码：<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('脚本已启动: ' + location.href);\n}, 2000);</code></pre><strong>请务必开启“允许用户脚本”</strong>。"
+    }
+}

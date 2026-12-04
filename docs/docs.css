@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #5f5f5f;
+    font-size: 93.75%;
+    font-family: Manrope, serif;
+    font-weight: 300;
+}
+header {
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+    background-color: #ffffff;
+}
+.container {
+    margin: 0 auto;
+    width: 970px;
+    max-width: 100%;
+    padding: 0 15px;
+}
+.menu {
+    width: 270px;
+    float: left;
+    padding-right: 20px;
+}
+.menu a {
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f7f7f7;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #5f5f5f;
+}
+.menu a:hover,
+.menu a.active {
+    background-color: #eeeeee;
+}
+.content {
+    float: left;
+    width: 670px;
+}
+.content > div {
+    display: none;
+}
+.content > div.active {
+    display: block;
+}
+.content {
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+    padding: 10px;
+}
+.content p:last-child {
+    margin-bottom: 0;
+}
+h2 {
+    color: #8f8f8f;
+    font-size: 112%;
+    font-weight: 400;
+    letter-spacing: .25px;
+    margin-bottom: 10px;
+    margin-top: 0;
+    padding-bottom: 4px;
+    padding-top: 0;
+}
+h3 {
+    color: #404040;
+    font-size: 104%;
+    font-weight: 600;
+    margin: 12px 0 4px;
+}
+.doc-item {
+    margin-bottom: 14px;
+    background: #f7f7f7;
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+.doc-item p {
+    margin: 4px 0;
+}
+.doc-item p:last-child {
+    margin-bottom: 0;
+}
+.doc-example {
+    color: #6f6f6f;
+}
+.doc-code {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin: 6px 0 0;
+    overflow-x: auto;
+    color: #404040;
+}
+.doc-code code {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    white-space: pre;
+}
+a {
+    color: #0075ff;
+}
+strong {
+    color: #404040;
+    font-weight: 600;
+}
+ul {
+    margin: 6px 0 0 18px;
+}
+
+
+/* ===================== DARK THEME (Tertuyul Solver & Bypass) ===================== */
+:root{ --t-bg:#0e1320; --t-panel:#171e30; --t-border:#2a3350; --t-text:#e6ebf5; --t-muted:#93a0b8; --t-accent2:#6ea8ff; }
+html, body{ background:var(--t-bg) !important; color:var(--t-text) !important; }
+.container, .content, .menu, .menu a, h1, h2, h3, p, li, td, span, code, pre{ color:var(--t-text) !important; }
+.menu a{ background:transparent !important; }
+.menu a:hover, .menu a:active{ background:var(--t-panel) !important; color:var(--t-accent2) !important; }
+pre, code{ background:var(--t-panel) !important; border:1px solid var(--t-border) !important; }
+a{ color:var(--t-accent2) !important; }
+hr{ border-color:var(--t-border) !important; }
+::-webkit-scrollbar{ width:10px; height:10px; }
+::-webkit-scrollbar-track{ background:var(--t-bg); }
+::-webkit-scrollbar-thumb{ background:#2a3350; border-radius:6px; }
+
+
+/* ---- dark theme: kill remaining light backgrounds ---- */
+body, .container, .content, .menu, .menu a, .active, .doc-item,
+h1,h2,h3,p,div,span,li,small,code,pre{
+    background-color: transparent !important;
+}
+body{ background: var(--t-bg) !important; }
+.content, .doc-item{ background: var(--t-panel) !important; }
+.menu{ background: var(--t-bg2) !important; }
+.menu a{ background: transparent !important; }
+.menu a:hover, .menu a.active, .active{ background: var(--t-panel2) !important; color: var(--t-accent2) !important; }
+.doc-item{ border:1px solid var(--t-border) !important; border-radius:10px; margin-bottom:10px; }
+pre, code{ background:#0f1625 !important; border:1px solid var(--t-border) !important; }
+.panel, .section{ background: var(--t-panel) !important; }

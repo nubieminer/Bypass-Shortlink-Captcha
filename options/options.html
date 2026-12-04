@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title data-lang="optionsPageTitle"></title>
+		<link rel="stylesheet" href="/vendor/codemirror/lib/codemirror.css">
+		<link rel="stylesheet" href="/vendor/codemirror/theme/eclipse.css">
+		<link rel="stylesheet" href="/options/options.css">
+	</head>
+	<body>
+	<header>
+		<a href="#" target="_blank" data-lang-link="/">
+			<img src="/assets/images/logo.svg" height="32">
+		</a>
+	</header>
+	<div class="container" style="display: none;">
+		<h2 data-lang="accountSettings"></h2>
+		<div class="content">
+			<table class="config">
+				<tr>
+					<td style="width: 100px;">
+						<span data-lang="apiKey"></span>
+					</td>
+					<td>
+						<div class="apikey-wrap">
+							<input type="text" name="apiKey" autocomplete="off" spellcheck="false">
+							<button type="button" class="apikey-eye" id="apikey-eye" title="Show / hide API key" aria-label="Show or hide API key">
+								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+							</button>
+							<button type="button" class="apikey-copy" id="apikey-copy" title="Copy API key" aria-label="Copy API key">
+								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg>
+							</button>
+						</div>
+					</td>
+					<td style="width: 140px; padding-left: 0;">
+						<button style="width: 100%" class="default-btn" id="connect" data-lang="login"></button>
+					</td>
+				</tr>
+				<tr>
+					<td colspan="3">
+						<div class="hint">
+							<span data-lang="doNotHaveApiKey"></span>
+							<span data-lang="createAccountToGetIt" data-lang-string="/"></span>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<form id="config-form">
+			<div class="section collapsed" id="general-settings-section">
+				<h2 class="section-toggle" data-lang="generalSettings"></h2>
+				<div class="content section-content">
+				<table class="config">
+					<tr>
+						<td>
+							<span data-lang="enablePlugin"></span>
+						</td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="isPluginEnabled" id="isPluginEnabled">
+								<label for="isPluginEnabled"></label>
+							</div>
+						</td>
+					</tr>
+                    <tr>
+                        <td data-lang="submitFormsAutomatically"></td>
+                        <td>
+                            <div class="switch">
+                                <input type="checkbox" name="autoSubmitForms" id="autoSubmitForms">
+                                <label for="autoSubmitForms"></label>
+                            </div>
+                        </td>
+                    </tr>
+					<tr>
+						<td data-lang="enabledDecisionAntibot"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="afterDecisionAntibot" id="afterDecisionAntibot">
+								<label for="afterDecisionAntibot"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="enabledrefreshPage"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="refreshPage" id="refreshPage">
+								<label for="refreshPage"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="enabledDeleteCoockie"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="deleteCoockie" id="deleteCoockie">
+								<label for="deleteCoockie"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="enabledOneCaptcha"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="oneCaptchaPerPage" id="oneCaptchaPerPage">
+								<label for="oneCaptchaPerPage"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="solverPanelPinned"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="solverPanelPinned" id="solverPanelPinned">
+								<label for="solverPanelPinned"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="enabledInterceptorRecaptcha"></td>
+						<td>
+							<div class="switch">
+								<input type="checkbox" name="interceptorRecaptcha" id="interceptorRecaptcha">
+								<label for="interceptorRecaptcha"></label>
+							</div>
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="defaultTimeoutToken"></td>
+						<td>
+							<input type="number" name="defaultTimeoutToken" data-type="int" min="5" max="600" value="300">
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="defaultTimeout"></td>
+						<td>
+							<input type="number" name="defaultTimeout" data-type="int" min="5" max="600" value="30">
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="attemptsLimit"></td>
+						<td>
+							<input type="number" name="attemptsLimit" data-type="int" min="0" max="20" value="5">
+						</td>
+					</tr>
+					<tr>
+						<td data-lang="resetSettingsTitle"></td>
+						<td>
+							<button type="button" class="default-btn reset-settings" data-lang="resetSettingsAction"></button>
+						</td>
+					</tr>
+				</table>
+				</div>
+			</div>
+			<div class="section collapsed" id="detailed-settings-section">
+				<h2 class="section-toggle" data-lang="detailedSettings"></h2>
+				<div class="content section-content">
+					<div class="detail-section collapsed" id="blacklist-settings">
+						<div class="detail-section-header">
+							<h2 data-lang="blackListTitle"></h2>
+						</div>
+						<div class="detail-section-content">
+							<div data-lang="clickDescription" class="subtitle"></div>
+							<textarea name="blackListUrls" rows="3" class="blacklist-textarea"></textarea>
+						</div>
+					</div>
+					<div class="detail-section collapsed" id="proxy-settings">
+						<div class="detail-section-header">
+							<h2 data-lang="proxySettings"></h2>
+						</div>
+						<div class="detail-section-content">
+							<div data-lang="proxySettingsDescription" class="subtitle"></div>
+						<table class="config proxy-fields">
+							<tr>
+								<td data-lang="proxyType"></td>
+								<td>
+									<select name="proxyType" data-proxy-field="1">
+										<option value="http">http</option>
+										<option value="https">https</option>
+										<option value="socks4">socks4</option>
+										<option value="socks5">socks5</option>
+									</select>
+								</td>
+							</tr>
+							<tr>
+								<td data-lang="proxyHost"></td>
+								<td>
+									<input type="text" name="proxyHost" data-proxy-field="1" placeholder="127.0.0.1">
+								</td>
+							</tr>
+							<tr>
+								<td data-lang="proxyPort"></td>
+								<td>
+									<input type="text" name="proxyPort" data-proxy-field="1" placeholder="8080">
+								</td>
+							</tr>
+							<tr>
+								<td data-lang="proxyLogin"></td>
+								<td>
+									<input type="text" name="proxyLogin" data-proxy-field="1">
+								</td>
+							</tr>
+							<tr>
+								<td data-lang="proxyPassword"></td>
+								<td>
+									<input type="text" name="proxyPassword" data-proxy-field="1">
+								</td>
+							</tr>
+						</table>
+						</div>
+					</div>
+					<div class="detail-section collapsed" id="site-rules">
+						<div class="detail-section-header">
+							<h2 data-lang="siteRulesTitle"></h2>
+						</div>
+						<div class="detail-section-content">
+							<div data-lang="siteRulesDescription" class="subtitle"></div>
+							<button type="button" class="default-btn new-site-rule" data-lang="siteRulesCreate"></button>
+							<div class="content"></div>
+						</div>
+					</div>
+					<div class="detail-section collapsed" id="script-rules">
+						<div class="detail-section-header">
+							<h2 data-lang="scriptRulesTitle"></h2>
+						</div>
+						<div class="detail-section-content">
+							<div data-lang="scriptRulesDescription" class="subtitle"></div>
+							<button type="button" class="default-btn new-script-rule" data-lang="scriptRulesCreate"></button>
+							<div class="content"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="section collapsed" id="shortlink-settings-section">
+				<h2 class="section-toggle" data-lang="shortlinkTitle"></h2>
+				<div class="content section-content">
+					<div data-lang="shortlinkDescription" class="subtitle"></div>
+					<table class="config">
+						<tr>
+							<td data-lang="shortlinkEnable"></td>
+							<td>
+								<div class="switch">
+									<input type="checkbox" name="solveShortlink" id="solveShortlink">
+									<label for="solveShortlink"></label>
+								</div>
+							</td>
+						</tr>
+						<tr>
+							<td data-lang="shortlinkDefaultHosts"></td>
+							<td>
+								<div class="shortlink-default-hosts" data-shortlink-default-hosts></div>
+							</td>
+						</tr>
+						<tr>
+							<td data-lang="shortlinkExtraHosts"></td>
+							<td>
+								<textarea name="shortlinkHosts" rows="3" class="blacklist-textarea" placeholder="Add your own hosts (optional) — separate by comma or new line&#10;Example:&#10;cuty.io, link.example.com"></textarea>
+							</td>
+						</tr>
+						<tr>
+							<td data-lang="shortlinkDelay"></td>
+							<td>
+								<input type="number" name="shortlinkRedirectDelay" data-type="int" min="0" max="600" value="60">
+							</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+		</form>
+	</div>
+	<div class="modal-overlay" id="script-editor-modal">
+		<div class="modal">
+			<div class="modal-header">
+				<div class="modal-title" data-lang="scriptEditorTitle"></div>
+				<button type="button" class="modal-close">&times;</button>
+			</div>
+			<div class="modal-body">
+				<div class="script-editor-meta">
+					<div><span data-lang="scriptEditorUrlLabel"></span>: <span class="script-editor-urls"></span></div>
+					<div><span data-lang="scriptEditorFileLabel"></span>: <span class="script-editor-file"></span></div>
+				</div>
+				<div class="script-editor-toolbar">
+					<button type="button" class="default-btn script-editor-validate" data-lang="scriptEditorValidate"></button>
+				</div>
+				<textarea class="script-editor-textarea" spellcheck="false"></textarea>
+				<div class="script-editor-error"></div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="default-btn script-editor-save" data-lang="save"></button>
+				<button type="button" class="default-btn script-editor-cancel" data-lang="cancel"></button>
+			</div>
+		</div>
+	</div>
+	<br><br>
+	<script src="/vendor/jquery/3.5.1/jquery.min.js"></script>
+	<script src="/common/config.js"></script>
+	<script src="/common/i18n.js"></script>
+	<script src="/vendor/codemirror/lib/codemirror.js"></script>
+	<script src="/vendor/codemirror/addon/edit/matchbrackets.js"></script>
+	<script src="/vendor/codemirror/addon/edit/closebrackets.js"></script>
+	<script src="/vendor/codemirror/mode/javascript/javascript.js"></script>
+	<script src="/options/options.js"></script>
+	</body>
+</html>

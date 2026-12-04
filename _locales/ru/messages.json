@@ -1,0 +1,753 @@
+{
+    "accountSettings": {
+        "message": "Настройки аккаунта:"
+    },
+    "accountSuccessfullyConnected": {
+        "message": "Аккаунт успешно подключен!"
+    },
+    "apiKey": {
+        "message": "API-ключ:"
+    },
+    "autoSubmitNoRules": {
+        "message": "Еще не добавлено ни одного правила..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "blackListDomain": {
+        "message": "Черный список URL"
+    },
+    "cancel": {
+        "message": "Отменить"
+    },
+    "clickDescription": {
+        "message": "Пропишите список доменов или URL, для которых нужно отключить скрипты расширения. На этих доменах капчи решаться не будут."
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "Список доменов Enterprise hCaptcha"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "Пропишите список доменов или URL, для которых нужно решать hCaptcha Enterprise."
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "Настройки для кликов"
+    },
+    "connect": {
+        "message": "Подключить"
+    },
+    "contactUs": {
+        "message": "Дайте нам знать: <a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">Создайте аккаунт</a> чтобы его получить.",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "Задержка"
+    },
+    "delete": {
+        "message": "Удалить"
+    },
+    "doNotHaveApiKey": {
+        "message": "Нет API-ключа?"
+    },
+    "edit": {
+        "message": "Изменить"
+    },
+    "enablePlugin": {
+        "message": "Включить"
+    },
+    "pluginToggleOn": {
+        "message": "ВКЛ"
+    },
+    "pluginToggleOff": {
+        "message": "ВЫКЛ"
+    },
+    "captchaTokensTitle": {
+        "message": "Токен"
+    },
+    "captchaClicksTitle": {
+        "message": "Клики"
+    },
+    "enabledSolveAutomatically": {
+        "message": "Решать автоматически"
+    },
+    "enabledDecisionAntibot": {
+        "message": "Решать капчу после успешного AntiBot"
+    },
+    "enabledOneCaptcha": {
+        "message": "Решать только одну капчу на странице"
+    },
+    "solverPanelPinned": {
+        "message": "Панель решения справа внизу"
+    },
+    "enabledrefreshPage": {
+        "message": "Обновить страницу,если не удалось решить капчу"
+    },
+    "enabledDeleteCoockie": {
+        "message": "Удалить сессионые куки при обновлении страницы"
+    },
+    "extDescription": {
+        "message": "Этот плагин помогает решать капчи на страницах сайтов."
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "Общие настройки:"
+    },
+    "resetSettingsTitle": {
+        "message": "Сброс настроек"
+    },
+    "resetSettingsAction": {
+        "message": "Сбросить"
+    },
+    "resetSettingsConfirm": {
+        "message": "Сбросить все настройки к значениям по умолчанию?"
+    },
+    "resetSettingsDone": {
+        "message": "Настройки сброшены."
+    },
+    "detailedSettings": {
+        "message": "Детальные настройки:"
+    },
+    "siteRulesTitle": {
+        "message": "Правила для сайта"
+    },
+    "siteRulesDescription": {
+        "message": "Включайте только нужные методы для совпадающих URL. Можно указать несколько URL через запятую."
+    },
+    "siteRulesCreate": {
+        "message": "Создать правило"
+    },
+    "siteRulesUrl": {
+        "message": "URL (includes)"
+    },
+    "siteRulesMethods": {
+        "message": "Методы"
+    },
+    "siteRulesEmpty": {
+        "message": "Правил для сайта пока нет..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "Сначала сохраните или отмените открытое правило!"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "URL обязателен!"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "Нужно выбрать хотя бы один метод!"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "Удалить правило"
+    },
+    "scriptRulesTitle": {
+        "message": "Правила скриптов"
+    },
+    "scriptRulesDescription": {
+        "message": "Инжектировать JS-файл при совпадении URL. Можно указать несколько URL через запятую. Включите «Разрешить пользовательские скрипты» в chrome://extensions."
+    },
+    "windowConfigTitle": {
+        "message": "Доступ к настройкам через window"
+    },
+    "windowConfigDescription": {
+        "message": "Если указать имя, настройки будут доступны на странице как window.<имя>. Если пусто — доступ не создается."
+    },
+    "windowConfigNameLabel": {
+        "message": "Имя переменной"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "Например: TertuyulConfig"
+    },
+    "scriptRulesCreate": {
+        "message": "Создать правило"
+    },
+    "scriptRulesEditCode": {
+        "message": "Код"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "JS файл"
+    },
+    "scriptRulesFileHint": {
+        "message": "Текущий файл:"
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "Сначала сохраните или отмените открытое правило!"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "URL обязателен!"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "Нужен JS файл!"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "Включите «Разрешить пользовательские скрипты» в chrome://extensions — без этого скрипт не будет работать."
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "Не удалось сохранить файл!"
+    },
+    "scriptEditorTitle": {
+        "message": "Редактор скрипта"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "Файл"
+    },
+    "scriptEditorValidate": {
+        "message": "Проверить"
+    },
+    "scriptEditorValidateOk": {
+        "message": "Ошибок не найдено."
+    },
+    "scriptEditorValidateFail": {
+        "message": "Ошибка:"
+    },
+    "scriptEditorLoadError": {
+        "message": "Код не найден. Вставьте его и сохраните."
+    },
+    "scriptEditorSaveError": {
+        "message": "Не удалось сохранить код."
+    },
+    "scriptEditorSaved": {
+        "message": "Код сохранен."
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "Удалить правило"
+    },
+    "blackListTitle": {
+        "message": "Управление черным списком"
+    },
+    "proxyHost": {
+        "message": "IP/Host"
+    },
+    "proxyPort": {
+        "message": "Порт"
+    },
+    "proxyLogin": {
+        "message": "Логин"
+    },
+    "proxyPassword": {
+        "message": "Пароль"
+    },
+    "haveAnyQuestions": {
+        "message": "Есть вопросы/предложения?"
+    },
+    "ifErrorRepeat": {
+        "message": "В случае ошибки, повторить"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "Список доменов"
+    },
+    "login": {
+        "message": "Войти"
+    },
+    "logout": {
+        "message": "Выход"
+    },
+    "manualLink": {
+        "message": "Документация"
+    },
+    "markAsCaptchaSource": {
+        "message": "Решать эту капчу"
+    },
+    "minScore": {
+        "message": "мин. score:"
+    },
+    "normalManual": {
+        "message": "Расположение изображения с капчей сохранено. Теперь укажите поле, куда вставить ответ."
+    },
+    "optionsPageTitle": {
+        "message": "Настройки расширения Tertuyul"
+    },
+    "proxySettings": {
+        "message": "Настройки прокси"
+    },
+    "proxySettingsDescription": {
+        "message": "Этот прокси будет отправлен для решения капчи."
+    },
+    "proxyType": {
+        "message": "Тип прокси"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "Вставить ответ на капчу сюда"
+    },
+    "save": {
+        "message": "Сохранить"
+    },
+    "seconds": {
+        "message": "секунд"
+    },
+    "settingsLink": {
+        "message": "Настройки"
+    },
+    "solveWith2Captcha": {
+        "message": "Решить "
+    },
+    "solved": {
+        "message": "решён!"
+    },
+    "solving": {
+        "message": "Решается..."
+    },
+    "submitFormsAutomatically": {
+        "message": "Отправлять формы автоматически"
+    },
+    "times": {
+        "message": "раз"
+    },
+    "useProxy": {
+        "message": "Использовать прокси"
+    },
+    "showExamplesBtn": {
+        "message": "Показать примеры"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. Нажать на элемент с id \"login-button\""
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. Обход DOM:"
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. Выполнить предопределенную функцию:"
+    },
+    "hcaptchabase64Attempts": {
+        "message": "Количество попыток решить hCaptcha Click"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "Иньекция скрипта для reCaptcha (с осторожностью)"
+    },
+    "defaultTimeoutToken": {
+        "message": "Время ожидания решения капчи для токенов (сек)"
+    },
+    "defaultTimeout": {
+        "message": "Время ожидания решения обычных капч (сек)"
+    },
+    "attemptsLimit": {
+        "message": "Количество попыток решить капчу"
+    },
+    "reviews": {
+        "message": "Пожалуйста, оставьте Отзыв"
+    },
+    "enabledHumanMove": {
+        "message": "Получать траекторию движения мыши"
+    },
+    "enabledVisualMove": {
+        "message": "Визуализация движения мыши"
+    },
+    "topUpBalance": {
+        "message": "Top up"
+    },
+    "docsPageTitle": {
+        "message": "Документация"
+    },
+    "docsIntro": {
+        "message": "Полный обзор всех настроек расширения."
+    },
+    "docsAccountTitle": {
+        "message": "Аккаунт"
+    },
+    "docsGeneralTitle": {
+        "message": "Общие настройки"
+    },
+    "docsCaptchaTitle": {
+        "message": "Методы решения"
+    },
+    "docsDetailedTitle": {
+        "message": "Детальные настройки"
+    },
+    "docsApiKey": {
+        "message": "<strong>API-ключ</strong> — ключ для подключения аккаунта и использования сервиса."
+    },
+    "docsEnablePlugin": {
+        "message": "<strong>ВКЛ/ВЫКЛ</strong> — включает или выключает работу расширения."
+    },
+    "docsAutoSubmitForms": {
+        "message": "<strong>Отправлять формы автоматически</strong> — после успешного решения отправляет форму с капчей."
+    },
+    "docsAfterDecisionAntibot": {
+        "message": "<strong>Решать капчу после успешного AntiBot</strong> — запускает решение, когда AntiBot пройден."
+    },
+    "docsRefreshPage": {
+        "message": "<strong>Обновить страницу при ошибке</strong> — перезагружает страницу, если капча не решилась."
+    },
+    "docsDeleteCookie": {
+        "message": "<strong>Удалить сессионные куки при обновлении</strong> — очищает session cookies перед перезагрузкой."
+    },
+    "docsOneCaptchaPerPage": {
+        "message": "<strong>Решать только одну капчу на странице</strong> — игнорирует остальные капчи на странице."
+    },
+    "docsInterceptorRecaptcha": {
+        "message": "<strong>Инъекция скрипта для reCaptcha</strong> — включает перехват reCaptcha (используйте осторожно)."
+    },
+    "docsDefaultTimeoutToken": {
+        "message": "<strong>Время ожидания решения токенов</strong> — таймаут для reCAPTCHA/hCaptcha токенов."
+    },
+    "docsDefaultTimeout": {
+        "message": "<strong>Время ожидания решения обычных капч</strong> — таймаут для изображений и кликовых капч."
+    },
+    "docsAttemptsLimit": {
+        "message": "<strong>Количество попыток решить капчу</strong> — лимит попыток на один виджет."
+    },
+    "docsSolveHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — включает решение hCaptcha."
+    },
+    "docsHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — стандартный режим получения токена."
+    },
+    "docsHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — решение кликовой капчи (изображения)."
+    },
+    "docsSolveRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — включает решение reCaptcha V2."
+    },
+    "docsSolveRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — включает решение reCaptcha V3."
+    },
+    "docsSolveTurnstile": {
+        "message": "<strong>Turnstile</strong> — включает решение Cloudflare Turnstile."
+    },
+    "docsSolveGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — включает решение Geetest."
+    },
+    "docsSolveSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — включает решение Yandex SmartCaptcha."
+    },
+    "docsSolveAmazon": {
+        "message": "<strong>Amazon</strong> — включает решение Amazon/AWS WAF."
+    },
+    "docsSolveTencent": {
+        "message": "<strong>Tencent</strong> — включает решение Tencent."
+    },
+    "docsSolveYidun": {
+        "message": "<strong>Yidun</strong> — включает решение Yidun."
+    },
+    "docsSolveCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — включает решение CaptchaFox."
+    },
+    "docsSolveAntiBot": {
+        "message": "<strong>AntiBot</strong> — включает решение AntiBot."
+    },
+    "docsSolveIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — включает решение IconCaptcha."
+    },
+    "docsSolvepCaptcha": {
+        "message": "<strong>pCaptcha</strong> — включает решение pCaptcha."
+    },
+    "docsSolveNormal": {
+        "message": "<strong>Изображения</strong> — распознавание обычных изображений с текстом."
+    },
+    "docsSolveFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — включает решение FaucetPay."
+    },
+    "docsSolveUpside": {
+        "message": "<strong>Upside-Down</strong> — включает решение Upside-Down."
+    },
+    "docsBlackList": {
+        "message": "<strong>Черный список</strong> — отключает скрипты расширения на указанных доменах/URL."
+    },
+    "docsProxy": {
+        "message": "<strong>Прокси</strong> — будет отправлен в запросах на решение капчи."
+    },
+    "docsSiteRules": {
+        "message": "<strong>Правила для сайта</strong> — задают список методов для совпадающего URL."
+    },
+    "docsScriptRules": {
+        "message": "<strong>Правила скриптов</strong> — инжектирует JS‑файл при совпадении URL (нужно включить «Разрешить пользовательские скрипты» в chrome://extensions)."
+    },
+    "docsMenuAbout": {
+        "message": "О расширении"
+    },
+    "docsMenuApiKey": {
+        "message": "API‑ключ"
+    },
+    "docsMenuEnablePlugin": {
+        "message": "ВКЛ/ВЫКЛ"
+    },
+    "docsMenuSolveAutomatically": {
+        "message": "Решать автоматически"
+    },
+    "docsMenuAutoSubmit": {
+        "message": "Автоотправка форм"
+    },
+    "docsMenuTimeouts": {
+        "message": "Таймауты"
+    },
+    "docsMenuAttemptsLimit": {
+        "message": "Лимит попыток"
+    },
+    "docsMenuBlacklist": {
+        "message": "Черный список"
+    },
+    "docsMenuProxy": {
+        "message": "Прокси"
+    },
+    "docsMenuSiteRules": {
+        "message": "Правила для сайта"
+    },
+    "docsMenuScriptRules": {
+        "message": "Правила скриптов"
+    },
+    "docsAboutTitle": {
+        "message": "О расширении"
+    },
+    "docsAboutText1": {
+        "message": "Tertuyul Solver & Bypass — мощный инструмент автоматизации, который находит капчи и запускает ваши сценарии на страницах."
+    },
+    "docsAboutText2": {
+        "message": "Он отправляет капчи на решение через ваш аккаунт, подставляет ответы и позволяет управлять поведением через правила и пользовательские скрипты."
+    },
+    "docsApiKeyTitle": {
+        "message": "API‑ключ"
+    },
+    "docsApiKeyText": {
+        "message": "API‑ключ нужен для подключения аккаунта. Получить его можно в <a href=\"https://Tertuyul.in/dashboard/login.php\" target=\"_blank\">личном кабинете</a>."
+    },
+    "docsEnablePluginTitle": {
+        "message": "ВКЛ/ВЫКЛ"
+    },
+    "docsEnablePluginText": {
+        "message": "Полностью включает или выключает работу расширения на всех сайтах."
+    },
+    "docsSolveAutomaticallyTitle": {
+        "message": "Решать автоматически"
+    },
+    "docsSolveAutomaticallyText": {
+        "message": "Включите только те типы капч, которые хотите решать автоматически."
+    },
+    "docsSolveAutomaticallyList": {
+        "message": "<ul><li>Если выключено — кнопка решения появится на странице.</li><li>Если включено — задача отправляется автоматически.</li></ul>"
+    },
+    "docsAutoSubmitTitle": {
+        "message": "Автоотправка форм"
+    },
+    "docsAutoSubmitText1": {
+        "message": "После решения капчи форма отправляется автоматически."
+    },
+    "docsAutoSubmitText2": {
+        "message": "Используйте осторожно, чтобы избежать повторных отправок при ошибках валидации."
+    },
+    "docsAfterDecisionAntibotTitle": {
+        "message": "Решать капчу после успешного AntiBot"
+    },
+    "docsRefreshPageTitle": {
+        "message": "Обновить страницу, если не удалось решить капчу"
+    },
+    "docsDeleteCookieTitle": {
+        "message": "Удалить сессионные куки при обновлении страницы"
+    },
+    "docsOneCaptchaPerPageTitle": {
+        "message": "Решать только одну капчу на странице"
+    },
+    "docsSolverPanelTitle": {
+        "message": "Панель решения в углу"
+    },
+    "docsInterceptorRecaptchaTitle": {
+        "message": "Инъекция скрипта для reCaptcha"
+    },
+    "docsTimeoutsTitle": {
+        "message": "Таймауты"
+    },
+    "docsTimeoutTokenText": {
+        "message": "Таймаут токенов — максимальное время ожидания решения reCAPTCHA/hCaptcha."
+    },
+    "docsTimeoutNormalText": {
+        "message": "Таймаут обычных капч — время ожидания для изображений и кликовых задач."
+    },
+    "docsAttemptsLimitTitle": {
+        "message": "Лимит попыток"
+    },
+    "docsAttemptsLimitText": {
+        "message": "Ограничивает число неудачных попыток решения капчи."
+    },
+    "docsResetSettingsTitle": {
+        "message": "Сброс настроек"
+    },
+    "docsResetSettingsText": {
+        "message": "Сбрасывает все настройки к значениям по умолчанию, но сохраняет API‑ключ."
+    },
+    "docsBlacklistTitle": {
+        "message": "Черный список"
+    },
+    "docsBlacklistText": {
+        "message": "На указанных доменах/URL скрипты расширения не запускаются, капчи не решаются."
+    },
+    "docsProxyTitle": {
+        "message": "Прокси"
+    },
+    "docsProxyText1": {
+        "message": "Прокси отправляется вместе с запросом на решение."
+    },
+    "docsProxyText2": {
+        "message": "Формат: <strong>type://login:pass@host:port</strong> (логин/пароль можно опустить)."
+    },
+    "docsSiteRulesTitle": {
+        "message": "Правила для сайта"
+    },
+    "docsSiteRulesText": {
+        "message": "Для совпадающего URL задайте список разрешенных методов — остальные удалите, чтобы они не использовались. Применяется первое совпадение. Пример: для <strong>example.com</strong> оставьте только <strong>reCaptcha V2</strong>."
+    },
+    "docsScriptRulesTitle": {
+        "message": "Правила скриптов"
+    },
+    "docsScriptRulesText": {
+        "message": "Инжектирует JS‑файл на страницах, где URL содержит заданный шаблон. Требуется «Разрешить пользовательские скрипты» в chrome://extensions."
+    },
+    "docsWindowConfigTitle": {
+        "message": "Доступ к настройкам через window"
+    },
+    "docsWindowConfigText": {
+        "message": "Если указать имя переменной, настройки будут доступны на странице как window.<имя>. Можно переключать параметры и отслеживать состояние решения капч. Если оставить пустым — доступ не создается.<pre class=\"doc-code\"><code>// выключить расширение\nwindow.TertuyulConfig.isPluginEnabled = false;</code></pre><pre class=\"doc-code\"><code>// создать правило для сайта\nwindow.TertuyulConfig.siteRules = [\n  {\n    urls: [\"example.com\", \"site.com/pay\"],\n    methods: [\"solveRecaptchaV2\"]\n  }\n];</code></pre><pre class=\"doc-code\"><code>// отслеживать состояние решения капчи\nwindow.addEventListener(\"mbCaptchaState\", (e) => {\n  console.log(e.detail.type, e.detail.state, e.detail.widgetId);\n});</code></pre>"
+    },
+    "docsMenuGeneral": {
+        "message": "Общие настройки"
+    },
+    "docsMenuCaptchaTypes": {
+        "message": "Типы капч (попап)"
+    },
+    "docsMenuDetailed": {
+        "message": "Детальные настройки"
+    },
+    "docsSettingEnablePlugin": {
+        "message": "Главный переключатель расширения. Когда выключено, расширение не ищет капчи и не отправляет задачи на решение. Пример: выключите, если хотите временно остановить списания баланса."
+    },
+    "docsSettingAutoSubmitForms": {
+        "message": "Сразу после решения капчи расширение нажимает «Submit/Отправить» для формы, где найдено поле ответа. Пример: на странице входа после решения капчи форма логина отправится сама."
+    },
+    "docsSettingAfterDecisionAntibot": {
+        "message": "Сначала проходит AntiBot, и только потом запускается решение следующей капчи. Пример: если AntiBot — это отдельная проверка, капча начнёт решаться только после её успеха."
+    },
+    "docsSettingRefreshPage": {
+        "message": "Если сервис вернул ошибку или решение не подошло, страница перезагрузится, чтобы получить новую капчу. Пример: капча истекла — страница обновится автоматически."
+    },
+    "docsSettingDeleteCookie": {
+        "message": "Перед перезагрузкой удаляются cookies сессии, чтобы сайт выдал «чистую» капчу. Пример: полезно, если сайт зацикливается на ошибочной сессии."
+    },
+    "docsSettingOneCaptchaPerPage": {
+        "message": "Если на странице несколько виджетов, будет решён только первый. Пример: на странице два блока reCaptcha, решится только верхний."
+    },
+    "docsSettingSolverPanel": {
+        "message": "Переносит блок решения в фиксированную панель справа внизу, чтобы он всегда был виден."
+    },
+    "docsSettingInterceptorRecaptcha": {
+        "message": "Перехватывает загрузку reCaptcha и подменяет поведение для стабильного решения. Используйте осторожно: на некоторых сайтах может ломать интерфейс."
+    },
+    "docsSettingDefaultTimeoutToken": {
+        "message": "Сколько секунд ждать ответ при решении капчи."
+    },
+    "docsSettingDefaultTimeout": {
+        "message": "Сколько секунд ждать ответ при решении капчи."
+    },
+    "docsSettingAttemptsLimit": {
+        "message": "Ограничивает число неудачных попыток решения капчи."
+    },
+    "docsCaptchaTypesTitle": {
+        "message": "Типы капч (попап)"
+    },
+    "docsCaptchaTypesIntro": {
+        "message": "Эти переключатели находятся в попапе и определяют, какие типы капч искать и решать."
+    },
+    "docsCaptchaHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — включает поиск и решение hCaptcha."
+    },
+    "docsCaptchaHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — режим токена (обычная hCaptcha)."
+    },
+    "docsCaptchaHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — кликовые задания с изображениями."
+    },
+    "docsCaptchaRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — стандартная reCaptcha V2."
+    },
+    "docsCaptchaRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — решение reCaptcha V3."
+    },
+    "docsCaptchaTurnstile": {
+        "message": "<strong>Turnstile</strong> — Cloudflare Turnstile."
+    },
+    "docsCaptchaGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — Geetest."
+    },
+    "docsCaptchaSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — Yandex SmartCaptcha."
+    },
+    "docsCaptchaAmazon": {
+        "message": "<strong>Amazon</strong> — Amazon/AWS WAF."
+    },
+    "docsCaptchaTencent": {
+        "message": "<strong>Tencent</strong> — Tencent captcha."
+    },
+    "docsCaptchaYidun": {
+        "message": "<strong>Yidun</strong> — Yidun captcha."
+    },
+    "docsCaptchaCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — CaptchaFox."
+    },
+    "docsCaptchaAntiBot": {
+        "message": "<strong>AntiBot</strong> — AntiBot."
+    },
+    "docsCaptchaIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — IconCaptcha."
+    },
+    "docsCaptchapCaptcha": {
+        "message": "<strong>pCaptcha</strong> — pCaptcha."
+    },
+    "docsCaptchaNormal": {
+        "message": "<strong>Изображения</strong> — обычные картинки с текстом."
+    },
+    "docsCaptchaFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — FaucetPay."
+    },
+    "docsCaptchaUpside": {
+        "message": "<strong>Upside-Down</strong> — капчи с перевёрнутым текстом."
+    },
+    "docsSettingBlacklist": {
+        "message": "Список доменов/URL через запятую, где расширение полностью выключается. На этих сайтах капчи не решаются."
+    },
+    "docsSettingBlacklistExample": {
+        "message": "Пример: <strong>example.com, https://site.com/path</strong>."
+    },
+    "docsSettingProxy": {
+        "message": "Используется для решения капч. В большинстве случаев использовать прокси не обязательно."
+    },
+    "docsSettingProxyFields": {
+        "message": "Формат: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSettingSiteRules": {
+        "message": "Оставьте только нужные методы, остальные удалите. Можно указать несколько URL через запятую — правило сработает для любого из них."
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "Пример: <strong>example.com, site.com/pay</strong> — оставить только <strong>reCaptcha V2</strong>. Применяется первое совпадение."
+    },
+    "docsSettingScriptRules": {
+        "message": "Подгружает ваш JS‑файл, если URL содержит заданную строку. Можно указать несколько URL через запятую."
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "Шаги:<br>1) создайте файл <strong>.js</strong> с кодом,<br>2) загрузите его в правило,<br>3) укажите часть URL (можно несколько через запятую).<br>Пример URL: <strong>site.com/pay, example.com</strong> — скрипт запустится на всех страницах с этим фрагментом.<br>Пример кода:<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('Скрипт запущен: ' + location.href);\n}, 2000);</code></pre><strong>Обязательно включите «Разрешить пользовательские скрипты»</strong> в chrome://extensions."
+    }
+}

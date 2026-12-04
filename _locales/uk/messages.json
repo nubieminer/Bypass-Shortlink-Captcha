@@ -1,0 +1,750 @@
+{
+    "accountSettings": {
+        "message": "Налаштування облікового запису:"
+    },
+    "accountSuccessfullyConnected": {
+        "message": "Обліковий запис успішно підключено!"
+    },
+    "apiKey": {
+        "message": "API-КЛЮЧ:"
+    },
+    "autoSubmitNoRules": {
+        "message": "Правила ще не додані..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "cancel": {
+        "message": "Скасувати"
+    },
+    "clickDescription": {
+        "message": "Вкажіть список доменів або URL, для яких потрібно вимкнути скрипти розширення. На цих доменах капчі не вирішуватимуться."
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "Список доменів Enterprise hCaptcha"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "Вкажіть список доменів або URL, для яких потрібно розв'язувати hCaptcha Enterprise."
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "Налаштування для кліків"
+    },
+    "connect": {
+        "message": "Підключити"
+    },
+    "contactUs": {
+        "message": "Зв'яжіться з нами: <a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">Створіть обліковий запис</a> щоб отримати його.",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "Затримка"
+    },
+    "delete": {
+        "message": "Видалити"
+    },
+    "doNotHaveApiKey": {
+        "message": "Немає API-КЛЮЧА?"
+    },
+    "edit": {
+        "message": "Редагувати"
+    },
+    "enablePlugin": {
+        "message": "Увімкнути"
+    },
+    "pluginToggleOn": {
+        "message": "УВІМК"
+    },
+    "pluginToggleOff": {
+        "message": "ВИМК"
+    },
+    "captchaTokensTitle": {
+        "message": "Токени"
+    },
+    "captchaClicksTitle": {
+        "message": "Кліки"
+    },
+    "enabledSolveAutomatically": {
+        "message": "Вирішувати автоматично"
+    },
+    "enabledDecisionAntibot": {
+        "message": "Вирішувати капчу після успішного AntiBot"
+    },
+    "enabledOneCaptcha": {
+        "message": "Вирішувати тільки одну капчу на сторінку"
+    },
+    "solverPanelPinned": {
+        "message": "Панель розв’язання внизу праворуч"
+    },
+    "enabledrefreshPage": {
+        "message": "Оновити сторінку, якщо капчу не вдалося вирішити"
+    },
+    "enabledDeleteCoockie": {
+        "message": "Видаляти сесійні cookie при оновленні сторінки"
+    },
+    "extDescription": {
+        "message": "Плагін Tertuyul solver дозволяє автоматично вирішувати капчі, знайдені на будь-якій веб-сторінці"
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "Загальні налаштування:"
+    },
+    "resetSettingsTitle": {
+        "message": "Скидання налаштувань"
+    },
+    "resetSettingsAction": {
+        "message": "Скинути"
+    },
+    "resetSettingsConfirm": {
+        "message": "Скинути всі налаштування до значень за замовчуванням?"
+    },
+    "resetSettingsDone": {
+        "message": "Налаштування скинуто."
+    },
+    "detailedSettings": {
+        "message": "Детальні налаштування:"
+    },
+    "siteRulesTitle": {
+        "message": "Правила для сайту"
+    },
+    "siteRulesDescription": {
+        "message": "Вмикайте лише вибрані методи для відповідних URL. Можна вказати кілька URL через кому."
+    },
+    "siteRulesCreate": {
+        "message": "Створити правило"
+    },
+    "siteRulesUrl": {
+        "message": "URL (містить)"
+    },
+    "siteRulesMethods": {
+        "message": "Методи"
+    },
+    "siteRulesEmpty": {
+        "message": "Правил для сайту ще немає..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "Спочатку збережіть або скасуйте відкрите правило!"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "URL обов'язковий!"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "Потрібно вибрати хоча б один метод!"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "Видалити правило"
+    },
+    "scriptRulesTitle": {
+        "message": "Правила скриптів"
+    },
+    "scriptRulesDescription": {
+        "message": "Інжектувати JS‑файл при збігу URL. Можна вказати кілька URL через кому. Увімкніть «Дозволити користувацькі скрипти» в chrome://extensions."
+    },
+    "windowConfigTitle": {
+        "message": "Доступ до налаштувань через window"
+    },
+    "windowConfigDescription": {
+        "message": "Якщо вказати ім'я, налаштування будуть доступні як window.<ім'я>. Якщо порожньо — доступ не створюється."
+    },
+    "windowConfigNameLabel": {
+        "message": "Ім'я змінної"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "Наприклад: TertuyulConfig"
+    },
+    "scriptRulesCreate": {
+        "message": "Створити правило"
+    },
+    "scriptRulesEditCode": {
+        "message": "Код"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "JS файл"
+    },
+    "scriptRulesFileHint": {
+        "message": "Поточний файл:"
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "Спочатку збережіть або скасуйте відкрите правило!"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "URL обов'язковий!"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "Потрібен JS файл!"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "Увімкніть «Дозволити користувацькі скрипти» в chrome://extensions — інакше скрипт не працюватиме."
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "Не вдалося зберегти файл!"
+    },
+    "scriptEditorTitle": {
+        "message": "Редактор скрипту"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "Файл"
+    },
+    "scriptEditorValidate": {
+        "message": "Перевірити"
+    },
+    "scriptEditorValidateOk": {
+        "message": "Помилок не знайдено."
+    },
+    "scriptEditorValidateFail": {
+        "message": "Помилка:"
+    },
+    "scriptEditorLoadError": {
+        "message": "Код не знайдено. Вставте його і збережіть."
+    },
+    "scriptEditorSaveError": {
+        "message": "Не вдалося зберегти код."
+    },
+    "scriptEditorSaved": {
+        "message": "Код збережено."
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "Видалити правило"
+    },
+    "blackListTitle": {
+        "message": "Керування чорним списком"
+    },
+    "proxyHost": {
+        "message": "IP/Host"
+    },
+    "proxyPort": {
+        "message": "Порт"
+    },
+    "proxyLogin": {
+        "message": "Логін"
+    },
+    "proxyPassword": {
+        "message": "Пароль"
+    },
+    "haveAnyQuestions": {
+        "message": "Є питання/пропозиції?"
+    },
+    "ifErrorRepeat": {
+        "message": "Якщо виникла помилка, повторити"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "Список доменів"
+    },
+    "login": {
+        "message": "Увійти"
+    },
+    "logout": {
+        "message": "Вийти"
+    },
+    "manualLink": {
+        "message": "Інструкція"
+    },
+    "markAsCaptchaSource": {
+        "message": "Позначити як джерело капчі"
+    },
+    "minScore": {
+        "message": "мін. оцінка:"
+    },
+    "normalManual": {
+        "message": "Розташування зображення з капчею збережено. Тепер, будь ласка, виберіть, куди помістити відповідь."
+    },
+    "optionsPageTitle": {
+        "message": "Налаштування розширення Tertuyul"
+    },
+    "proxySettings": {
+        "message": "Налаштування проксі"
+    },
+    "proxySettingsDescription": {
+        "message": "Цей проксі буде надіслано для вирішення капчі."
+    },
+    "proxyType": {
+        "message": "Тип проксі"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "Введіть відповідь капчі тут"
+    },
+    "save": {
+        "message": "Зберегти"
+    },
+    "seconds": {
+        "message": "секунд"
+    },
+    "settingsLink": {
+        "message": "Налаштування"
+    },
+    "solveWith2Captcha": {
+        "message": "Вирішити за допомогою "
+    },
+    "solved": {
+        "message": "вирішено!"
+    },
+    "solving": {
+        "message": "Вирішується..."
+    },
+    "submitFormsAutomatically": {
+        "message": "Відправляти форми автоматично"
+    },
+    "times": {
+        "message": "разів"
+    },
+    "useProxy": {
+        "message": "Використовувати проксі"
+    },
+    "showExamplesBtn": {
+        "message": "Показати приклади"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. Натисніть на елемент з id \"login-button\""
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. Перехід по DOM:"
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. Виконання попередньо визначеної функції:"
+    },
+    "hcaptchabase64Attempts": {
+        "message": "Кількість спроб вирішити hCaptcha Click"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "Ін'єкція скрипта для reCaptcha (з обережністю)"
+    },
+    "defaultTimeoutToken": {
+        "message": "Час очікування рішення капчі для токенів (сек)"
+    },
+    "defaultTimeout": {
+        "message": "Час очікування рішення звичайних капч (сек)"
+    },
+    "attemptsLimit": {
+        "message": "Кількість спроб вирішити капчу"
+    },
+    "reviews": {
+        "message": "Будь ласка, залишіть відгук"
+    },
+    "enabledHumanMove": {
+        "message": "Отримувати траєкторію руху миші"
+    },
+    "enabledVisualMove": {
+        "message": "Візуалізація руху миші"
+    },
+    "topUpBalance": {
+        "message": "Top up"
+    },
+    "docsPageTitle": {
+        "message": "Документація"
+    },
+    "docsIntro": {
+        "message": "Повний огляд усіх налаштувань розширення."
+    },
+    "docsAccountTitle": {
+        "message": "Акаунт"
+    },
+    "docsGeneralTitle": {
+        "message": "Загальні налаштування"
+    },
+    "docsCaptchaTitle": {
+        "message": "Методи розв'язання"
+    },
+    "docsDetailedTitle": {
+        "message": "Детальні налаштування"
+    },
+    "docsApiKey": {
+        "message": "<strong>API‑ключ</strong> — ключ для підключення акаунта та використання сервісу."
+    },
+    "docsEnablePlugin": {
+        "message": "<strong>УВІМК/ВИМК</strong> — вмикає або вимикає розширення."
+    },
+    "docsAutoSubmitForms": {
+        "message": "<strong>Відправляти форми автоматично</strong> — відправляє форму після успішного вирішення капчі."
+    },
+    "docsAfterDecisionAntibot": {
+        "message": "<strong>Вирішувати після AntiBot</strong> — запускає вирішення після успішного AntiBot."
+    },
+    "docsRefreshPage": {
+        "message": "<strong>Оновити сторінку при помилці</strong> — перезавантажує сторінку, якщо капчу не вирішено."
+    },
+    "docsDeleteCookie": {
+        "message": "<strong>Видаляти сесійні cookie при оновленні</strong> — очищає сесійні cookie перед перезавантаженням."
+    },
+    "docsOneCaptchaPerPage": {
+        "message": "<strong>Вирішувати тільки одну капчу на сторінці</strong> — ігнорує інші капчі на сторінці."
+    },
+    "docsInterceptorRecaptcha": {
+        "message": "<strong>Ін'єкція скрипта reCaptcha</strong> — вмикає перехоплення reCaptcha (обережно)."
+    },
+    "docsDefaultTimeoutToken": {
+        "message": "<strong>Час очікування токенів</strong> — таймаут для токенів reCAPTCHA/hCaptcha."
+    },
+    "docsDefaultTimeout": {
+        "message": "<strong>Час очікування звичайних капч</strong> — таймаут для зображень/кліків."
+    },
+    "docsAttemptsLimit": {
+        "message": "<strong>Ліміт спроб</strong> — максимальна кількість спроб на один віджет."
+    },
+    "docsSolveHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — вмикає вирішення hCaptcha."
+    },
+    "docsHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — стандартний режим токена."
+    },
+    "docsHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — вирішення клікових/зображень."
+    },
+    "docsSolveRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — вмикає вирішення reCaptcha V2."
+    },
+    "docsSolveRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — вмикає вирішення reCaptcha V3."
+    },
+    "docsSolveTurnstile": {
+        "message": "<strong>Turnstile</strong> — вмикає вирішення Cloudflare Turnstile."
+    },
+    "docsSolveGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — вмикає вирішення Geetest."
+    },
+    "docsSolveSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — вмикає вирішення Yandex SmartCaptcha."
+    },
+    "docsSolveAmazon": {
+        "message": "<strong>Amazon</strong> — вмикає вирішення Amazon/AWS WAF."
+    },
+    "docsSolveTencent": {
+        "message": "<strong>Tencent</strong> — вмикає вирішення Tencent."
+    },
+    "docsSolveYidun": {
+        "message": "<strong>Yidun</strong> — вмикає вирішення Yidun."
+    },
+    "docsSolveCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — вмикає вирішення CaptchaFox."
+    },
+    "docsSolveAntiBot": {
+        "message": "<strong>AntiBot</strong> — вмикає вирішення AntiBot."
+    },
+    "docsSolveIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — вмикає вирішення IconCaptcha."
+    },
+    "docsSolvepCaptcha": {
+        "message": "<strong>pCaptcha</strong> — вмикає вирішення pCaptcha."
+    },
+    "docsSolveNormal": {
+        "message": "<strong>Зображення</strong> — розпізнавання тексту на зображеннях."
+    },
+    "docsSolveFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — вмикає вирішення FaucetPay."
+    },
+    "docsSolveUpside": {
+        "message": "<strong>Upside-Down</strong> — вмикає вирішення Upside-Down."
+    },
+    "docsBlackList": {
+        "message": "<strong>Чорний список</strong> — вимикає скрипти розширення для вказаних доменів/URL."
+    },
+    "docsProxy": {
+        "message": "<strong>Проксі</strong> — надсилається у запитах на вирішення капчі."
+    },
+    "docsSiteRules": {
+        "message": "<strong>Правила для сайту</strong> — задають методи для відповідних URL."
+    },
+    "docsScriptRules": {
+        "message": "<strong>Правила скриптів</strong> — інжектує JS‑файл для відповідних URL (потрібно увімкнути «Дозволити користувацькі скрипти» в chrome://extensions)."
+    },
+    "docsMenuAbout": {
+        "message": "Про розширення"
+    },
+    "docsMenuApiKey": {
+        "message": "API‑ключ"
+    },
+    "docsMenuEnablePlugin": {
+        "message": "УВІМК/ВИМК"
+    },
+    "docsMenuSolveAutomatically": {
+        "message": "Автоматичне вирішення"
+    },
+    "docsMenuAutoSubmit": {
+        "message": "Автовідправка"
+    },
+    "docsMenuTimeouts": {
+        "message": "Таймаути"
+    },
+    "docsMenuAttemptsLimit": {
+        "message": "Ліміт спроб"
+    },
+    "docsMenuBlacklist": {
+        "message": "Чорний список"
+    },
+    "docsMenuProxy": {
+        "message": "Проксі"
+    },
+    "docsMenuSiteRules": {
+        "message": "Правила сайту"
+    },
+    "docsMenuScriptRules": {
+        "message": "Правила скриптів"
+    },
+    "docsAboutTitle": {
+        "message": "Про розширення"
+    },
+    "docsAboutText1": {
+        "message": "Tertuyul Solver & Bypass — потужний інструмент автоматизації, який знаходить капчі та запускає ваші сценарії на сторінках."
+    },
+    "docsAboutText2": {
+        "message": "Він надсилає капчі на розв’язання через ваш акаунт, підставляє відповіді й дозволяє керувати поведінкою через правила та користувацькі скрипти."
+    },
+    "docsApiKeyTitle": {
+        "message": "API‑ключ"
+    },
+    "docsApiKeyText": {
+        "message": "API‑ключ потрібен для підключення акаунта. Його можна отримати в кабінеті."
+    },
+    "docsEnablePluginTitle": {
+        "message": "УВІМК/ВИМК"
+    },
+    "docsEnablePluginText": {
+        "message": "Повністю вмикає або вимикає роботу розширення."
+    },
+    "docsSolveAutomaticallyTitle": {
+        "message": "Автоматичне вирішення"
+    },
+    "docsSolveAutomaticallyText": {
+        "message": "Увімкніть лише потрібні типи капч."
+    },
+    "docsSolveAutomaticallyList": {
+        "message": "<ul><li>Вимкнено — з'явиться кнопка вирішення.</li><li>Увімкнено — надсилається автоматично.</li></ul>"
+    },
+    "docsAutoSubmitTitle": {
+        "message": "Автовідправка форм"
+    },
+    "docsAutoSubmitText1": {
+        "message": "Відправляє форму автоматично після вирішення капчі."
+    },
+    "docsAutoSubmitText2": {
+        "message": "Використовуйте обережно, щоб уникнути повторних відправок."
+    },
+    "docsAfterDecisionAntibotTitle": {
+        "message": "Вирішувати після успішного AntiBot"
+    },
+    "docsRefreshPageTitle": {
+        "message": "Оновити сторінку, якщо капча не вирішилась"
+    },
+    "docsDeleteCookieTitle": {
+        "message": "Видалити сесійні cookies під час оновлення"
+    },
+    "docsOneCaptchaPerPageTitle": {
+        "message": "Вирішувати лише одну капчу на сторінці"
+    },
+    "docsSolverPanelTitle": {
+        "message": "Закріплена панель розв’язання"
+    },
+    "docsInterceptorRecaptchaTitle": {
+        "message": "Інʼєкція скрипта для reCaptcha"
+    },
+    "docsTimeoutsTitle": {
+        "message": "Таймаути"
+    },
+    "docsTimeoutTokenText": {
+        "message": "Скільки секунд чекати відповідь при розв’язанні капчі."
+    },
+    "docsTimeoutNormalText": {
+        "message": "Скільки секунд чекати відповідь при розв’язанні капчі."
+    },
+    "docsAttemptsLimitTitle": {
+        "message": "Ліміт спроб"
+    },
+    "docsAttemptsLimitText": {
+        "message": "Обмежує кількість невдалих спроб розв’язання капчі."
+    },
+    "docsResetSettingsTitle": {
+        "message": "Скидання налаштувань"
+    },
+    "docsResetSettingsText": {
+        "message": "Скидає всі налаштування до стандартних, зберігаючи API‑ключ."
+    },
+    "docsBlacklistTitle": {
+        "message": "Чорний список"
+    },
+    "docsBlacklistText": {
+        "message": "На цих доменах/URL скрипти не запускаються і капчі не вирішуються."
+    },
+    "docsProxyTitle": {
+        "message": "Проксі"
+    },
+    "docsProxyText1": {
+        "message": "Використовується для розв’язання капч. У більшості випадків проксі не потрібен."
+    },
+    "docsProxyText2": {
+        "message": "Формат: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSiteRulesTitle": {
+        "message": "Правила сайту"
+    },
+    "docsSiteRulesText": {
+        "message": "Задайте методи для відповідних URL. Використовується перше співпадіння."
+    },
+    "docsScriptRulesTitle": {
+        "message": "Правила скриптів"
+    },
+    "docsScriptRulesText": {
+        "message": "Інжектує JS‑файл за збігом URL. Потрібно «Дозволити користувацькі скрипти»."
+    },
+    "docsWindowConfigTitle": {
+        "message": "Доступ до налаштувань через window"
+    },
+    "docsWindowConfigText": {
+        "message": "Якщо вказати ім'я змінної, налаштування будуть доступні як window.<ім'я>. Якщо порожньо — доступ вимкнений."
+    },
+    "docsMenuGeneral": {
+        "message": "Загальні налаштування"
+    },
+    "docsMenuCaptchaTypes": {
+        "message": "Типи капч (попап)"
+    },
+    "docsMenuDetailed": {
+        "message": "Детальні налаштування"
+    },
+    "docsSettingEnablePlugin": {
+        "message": "Головний перемикач. Якщо вимкнено, задачі не надсилаються."
+    },
+    "docsSettingAutoSubmitForms": {
+        "message": "Надсилає форму з відповіддю."
+    },
+    "docsSettingAfterDecisionAntibot": {
+        "message": "Запускає вирішення після успішного AntiBot."
+    },
+    "docsSettingRefreshPage": {
+        "message": "Перезавантажує сторінку при помилці."
+    },
+    "docsSettingDeleteCookie": {
+        "message": "Очищає cookie перед перезавантаженням."
+    },
+    "docsSettingOneCaptchaPerPage": {
+        "message": "Ігнорує інші віджети."
+    },
+    "docsSettingSolverPanel": {
+        "message": "Переміщує блок розв’язання у фіксовану панель внизу праворуч."
+    },
+    "docsSettingInterceptorRecaptcha": {
+        "message": "Вмикає перехоплення; обережно."
+    },
+    "docsSettingDefaultTimeoutToken": {
+        "message": "Скільки секунд чекати відповідь при розв’язанні капчі."
+    },
+    "docsSettingDefaultTimeout": {
+        "message": "Скільки секунд чекати відповідь при розв’язанні капчі."
+    },
+    "docsSettingAttemptsLimit": {
+        "message": "Обмежує кількість невдалих спроб розв’язання капчі."
+    },
+    "docsCaptchaTypesTitle": {
+        "message": "Типи капч (попап)"
+    },
+    "docsCaptchaTypesIntro": {
+        "message": "Ці перемикачі в попапі визначають, які типи капч шукати та вирішувати."
+    },
+    "docsCaptchaHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — вмикає hCaptcha."
+    },
+    "docsCaptchaHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — режим токена."
+    },
+    "docsCaptchaHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — клікові/зображення."
+    },
+    "docsCaptchaRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — reCaptcha V2."
+    },
+    "docsCaptchaRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — reCaptcha V3."
+    },
+    "docsCaptchaTurnstile": {
+        "message": "<strong>Turnstile</strong> — Cloudflare Turnstile."
+    },
+    "docsCaptchaGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — Geetest."
+    },
+    "docsCaptchaSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — Yandex SmartCaptcha."
+    },
+    "docsCaptchaAmazon": {
+        "message": "<strong>Amazon</strong> — Amazon/AWS WAF."
+    },
+    "docsCaptchaTencent": {
+        "message": "<strong>Tencent</strong> — Tencent."
+    },
+    "docsCaptchaYidun": {
+        "message": "<strong>Yidun</strong> — Yidun."
+    },
+    "docsCaptchaCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — CaptchaFox."
+    },
+    "docsCaptchaAntiBot": {
+        "message": "<strong>AntiBot</strong> — AntiBot."
+    },
+    "docsCaptchaIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — IconCaptcha."
+    },
+    "docsCaptchapCaptcha": {
+        "message": "<strong>pCaptcha</strong> — pCaptcha."
+    },
+    "docsCaptchaNormal": {
+        "message": "<strong>Зображення</strong> — звичайні картинки з текстом."
+    },
+    "docsCaptchaFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — FaucetPay."
+    },
+    "docsCaptchaUpside": {
+        "message": "<strong>Upside-Down</strong> — перевернутий текст."
+    },
+    "docsSettingBlacklist": {
+        "message": "Домени/URL через кому, де розширення вимикається."
+    },
+    "docsSettingBlacklistExample": {
+        "message": "Приклад: <strong>example.com, https://site.com/path</strong>."
+    },
+    "docsSettingProxy": {
+        "message": "Використовується для розв’язання капч. У більшості випадків проксі не потрібен."
+    },
+    "docsSettingProxyFields": {
+        "message": "Формат: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSettingSiteRules": {
+        "message": "Залиште лише потрібні методи, інші видаліть. Можна вказати кілька URL через кому."
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "Приклад: <strong>example.com, site.com/pay</strong> — залиште тільки <strong>reCaptcha V2</strong>. Використовується перше співпадіння."
+    },
+    "docsSettingScriptRules": {
+        "message": "Інжектує ваш JS, коли URL містить шаблон. Можна вказати кілька URL через кому."
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "Кроки:<br>1) створіть файл <strong>.js</strong> з кодом,<br>2) завантажте його в правило,<br>3) вкажіть частину URL (можна кілька через кому).<br>Приклад URL: <strong>site.com/pay, example.com</strong> — скрипт запуститься на всіх сторінках з цими фрагментами.<br>Приклад коду:<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('Скрипт запущено: ' + location.href);\n}, 2000);</code></pre><strong>Обовʼязково увімкніть «Дозволити користувацькі скрипти»</strong>."
+    }
+}

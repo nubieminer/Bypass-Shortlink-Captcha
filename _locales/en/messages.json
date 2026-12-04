@@ -1,0 +1,771 @@
+{
+    "accountSettings": {
+        "message": "Account Settings:"
+    },
+    "accountSuccessfullyConnected": {
+        "message": "Account successfully connected!"
+    },
+    "apiKey": {
+        "message": "API-KEY:"
+    },
+    "autoSubmitNoRules": {
+        "message": "No rules added yet..."
+    },
+    "balance": {
+        "message": "Balance"
+    },
+    "cancel": {
+        "message": "Cancel"
+    },
+    "clickDescription": {
+        "message": "Enter a list of domains or URLs where extension scripts should be disabled. Captchas on those domains will not be solved."
+    },
+    "hcaptchaEnterpriseDomainsTitle": {
+        "message": "Enterprise hCaptcha domains list"
+    },
+    "hcaptchaEnterpriseDomainsDescription": {
+        "message": "Enter a list of domains or URLs where hCaptcha Enterprise should be solved."
+    },
+    "hcaptchaEnterpriseDomainsPlaceholder": {
+        "message": "example.com, https://site.com/path"
+    },
+    "clickSettings": {
+        "message": "Click Settings"
+    },
+    "connect": {
+        "message": "Connect"
+    },
+    "contactUs": {
+        "message": "Contact us: <a href=\"mailto:$email$\">$email$</a>",
+        "placeholders": {
+            "email": {
+                "content": "$1"
+            }
+        }
+    },
+    "createAccountToGetIt": {
+        "message": "<a href=\"#\" data-lang-link=\"$link$\" target=\"_blank\">Create account</a> to get it.",
+        "placeholders": {
+            "link": {
+                "content": "$1"
+            }
+        }
+    },
+    "delay": {
+        "message": "Delay"
+    },
+    "delete": {
+        "message": "Delete"
+    },
+    "doNotHaveApiKey": {
+        "message": "Do not have API-KEY?"
+    },
+    "edit": {
+        "message": "Edit"
+    },
+    "enablePlugin": {
+        "message": "Enable"
+    },
+    "pluginToggleOn": {
+        "message": "ON"
+    },
+    "pluginToggleOff": {
+        "message": "OFF"
+    },
+    "captchaTokensTitle": {
+        "message": "Token"
+    },
+    "captchaClicksTitle": {
+        "message": "Clicks"
+    },
+    "enabledSolveAutomatically": {
+        "message": "Solve automatically"
+    },
+    "enabledDecisionAntibot": {
+        "message": "Solve captcha after successful AntiBot"
+    },
+    "enabledOneCaptcha": {
+        "message": "Solve only one captcha per page"
+    },
+    "solverPanelPinned": {
+        "message": "Solver panel in bottom-right corner"
+    },
+    "enabledrefreshPage": {
+        "message": "Refresh the page if the captcha could not be solved"
+    },
+    "enabledDeleteCoockie": {
+        "message": "Delete session cookies when updating the page"
+    },
+    "extDescription": {
+        "message": "Automatically solves captchas and shortlinks on web pages using the Tertuyul API (https://tertuyul.my.id). Add your API key once; the extension works in the background."
+    },
+    "extName": {
+        "message": "Tertuyul Shortlink & Captcha Solver"
+    },
+    "extShortName": {
+        "message": "Tertuyul Solver"
+    },
+    "generalSettings": {
+        "message": "General settings:"
+    },
+    "resetSettingsTitle": {
+        "message": "Reset settings"
+    },
+    "resetSettingsAction": {
+        "message": "Reset"
+    },
+    "resetSettingsConfirm": {
+        "message": "Reset all settings to defaults?"
+    },
+    "resetSettingsDone": {
+        "message": "Settings have been reset."
+    },
+    "detailedSettings": {
+        "message": "Detailed settings:"
+    },
+    "siteRulesTitle": {
+        "message": "Site rules"
+    },
+    "siteRulesDescription": {
+        "message": "Enable only selected methods for matching URLs. You can enter multiple URLs separated by commas."
+    },
+    "siteRulesCreate": {
+        "message": "Create rule"
+    },
+    "siteRulesUrl": {
+        "message": "URL (includes)"
+    },
+    "siteRulesMethods": {
+        "message": "Methods"
+    },
+    "siteRulesEmpty": {
+        "message": "No site rules yet..."
+    },
+    "siteRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "siteRulesAlertFormOpened": {
+        "message": "Please save or cancel the opened rule first!"
+    },
+    "siteRulesAlertUrlRequired": {
+        "message": "URL is required!"
+    },
+    "siteRulesAlertMethodsRequired": {
+        "message": "Select at least one method!"
+    },
+    "siteRulesConfirmDelete": {
+        "message": "Delete rule"
+    },
+    "scriptRulesTitle": {
+        "message": "Script rules"
+    },
+    "scriptRulesDescription": {
+        "message": "Inject a JS file when URL matches. You can enter multiple URLs separated by commas. Enable \"Allow user scripts\" in chrome://extensions."
+    },
+    "windowConfigTitle": {
+        "message": "Window access to settings"
+    },
+    "windowConfigDescription": {
+        "message": "If set, settings are available on the page as window.<name>. Leave empty to disable."
+    },
+    "windowConfigNameLabel": {
+        "message": "Variable name"
+    },
+    "windowConfigNamePlaceholder": {
+        "message": "e.g. TertuyulConfig"
+    },
+    "scriptRulesCreate": {
+        "message": "Create rule"
+    },
+    "scriptRulesEditCode": {
+        "message": "Code"
+    },
+    "scriptRulesUrlPlaceholder": {
+        "message": "example.com/path, site.com/pay"
+    },
+    "scriptRulesFile": {
+        "message": "JS file"
+    },
+    "scriptRulesFileHint": {
+        "message": "Current file:"
+    },
+    "scriptRulesAlertFormOpened": {
+        "message": "Please save or cancel the opened rule first!"
+    },
+    "scriptRulesAlertUrlRequired": {
+        "message": "URL is required!"
+    },
+    "scriptRulesAlertFileRequired": {
+        "message": "JS file is required!"
+    },
+    "scriptRulesAlertUserScripts": {
+        "message": "Enable \"Allow user scripts\" in chrome://extensions — otherwise the script will not run."
+    },
+    "scriptRulesAlertSaveFailed": {
+        "message": "Failed to save file!"
+    },
+    "scriptEditorTitle": {
+        "message": "Script editor"
+    },
+    "scriptEditorUrlLabel": {
+        "message": "URL"
+    },
+    "scriptEditorFileLabel": {
+        "message": "File"
+    },
+    "scriptEditorValidate": {
+        "message": "Validate"
+    },
+    "scriptEditorValidateOk": {
+        "message": "No errors found."
+    },
+    "scriptEditorValidateFail": {
+        "message": "Error:"
+    },
+    "scriptEditorLoadError": {
+        "message": "Code not found. Paste it here and save."
+    },
+    "scriptEditorSaveError": {
+        "message": "Failed to save code."
+    },
+    "scriptEditorSaved": {
+        "message": "Code saved."
+    },
+    "scriptRulesConfirmDelete": {
+        "message": "Delete rule"
+    },
+    "blackListTitle": {
+        "message": "Blacklist management"
+    },
+    "proxyHost": {
+        "message": "IP/Host"
+    },
+    "proxyPort": {
+        "message": "Port"
+    },
+    "proxyLogin": {
+        "message": "Login"
+    },
+    "proxyPassword": {
+        "message": "Password"
+    },
+    "haveAnyQuestions": {
+        "message": "Have any questions/suggestions?"
+    },
+    "ifErrorRepeat": {
+        "message": "If error happens, repeat"
+    },
+    "images": {
+        "message": "Images-text"
+    },
+    "listHostsClick": {
+        "message": "List of domains"
+    },
+    "login": {
+        "message": "Login"
+    },
+    "logout": {
+        "message": "Logout"
+    },
+    "manualLink": {
+        "message": "Manual"
+    },
+    "markAsCaptchaSource": {
+        "message": "Mark as captcha source"
+    },
+    "minScore": {
+        "message": "min. score:"
+    },
+    "normalManual": {
+        "message": "Location of image with captcha is saved. Now, please choose where to put answer."
+    },
+    "optionsPageTitle": {
+        "message": "Tertuyul Solver & Bypass Settings"
+    },
+    "proxySettings": {
+        "message": "Proxy settings"
+    },
+    "proxySettingsDescription": {
+        "message": "This proxy will be sent for captcha solving."
+    },
+    "proxyType": {
+        "message": "Proxy type"
+    },
+    "putCaptchaAnswerHere": {
+        "message": "Put captcha answer here"
+    },
+    "save": {
+        "message": "Save"
+    },
+    "seconds": {
+        "message": "seconds"
+    },
+    "settingsLink": {
+        "message": "Settings"
+    },
+    "solveWith2Captcha": {
+        "message": "Solve "
+    },
+    "solved": {
+        "message": "solved!"
+    },
+    "solving": {
+        "message": "Solving..."
+    },
+    "submitFormsAutomatically": {
+        "message": "Submit forms automatically"
+    },
+    "times": {
+        "message": "times"
+    },
+    "useProxy": {
+        "message": "Use proxy"
+    },
+    "showExamplesBtn": {
+        "message": "Show Examples"
+    },
+    "submitFormsAutoExample1": {
+        "message": "1. Click on element with id \"login-button\""
+    },
+    "submitFormsAutoExample2": {
+        "message": "2. Traverse DOM:"
+    },
+    "submitFormsAutoExample3": {
+        "message": "3. Execute predefined function:"
+    },
+    "hcaptchabase64Attempts": {
+        "message": "Number of attempts to solve hCaptcha Click"
+    },
+    "enabledInterceptorRecaptcha": {
+        "message": "ReCaptcha script injection (use with caution)"
+    },
+    "defaultTimeoutToken": {
+        "message": "Token solving timeout (seconds)"
+    },
+    "defaultTimeout": {
+        "message": "Regular captcha solving timeout (seconds)"
+    },
+    "attemptsLimit": {
+        "message": "Number of attempts to solve captcha"
+    },
+    "reviews": {
+        "message": "Please leave a Review"
+    },
+    "enabledHumanMove": {
+        "message": "Get mouse movement trajectory"
+    },
+    "enabledVisualMove": {
+        "message": "Mouse movement visualization"
+    },
+    "topUpBalance": {
+        "message": "Top up"
+    },
+    "docsPageTitle": {
+        "message": "Documentation"
+    },
+    "docsIntro": {
+        "message": "Complete overview of all extension settings."
+    },
+    "docsAccountTitle": {
+        "message": "Account"
+    },
+    "docsGeneralTitle": {
+        "message": "General settings"
+    },
+    "docsCaptchaTitle": {
+        "message": "Solving methods"
+    },
+    "docsDetailedTitle": {
+        "message": "Detailed settings"
+    },
+    "docsApiKey": {
+        "message": "<strong>API key</strong> — key to connect your account and use the service."
+    },
+    "docsEnablePlugin": {
+        "message": "<strong>ON/OFF</strong> — enables or disables the extension."
+    },
+    "docsAutoSubmitForms": {
+        "message": "<strong>Submit forms automatically</strong> — submits the form after a captcha is solved."
+    },
+    "docsAfterDecisionAntibot": {
+        "message": "<strong>Solve after AntiBot</strong> — starts solving when AntiBot passes."
+    },
+    "docsRefreshPage": {
+        "message": "<strong>Refresh page on error</strong> — reloads the page if captcha is not solved."
+    },
+    "docsDeleteCookie": {
+        "message": "<strong>Delete session cookies on refresh</strong> — clears session cookies before reload."
+    },
+    "docsOneCaptchaPerPage": {
+        "message": "<strong>Solve only one captcha per page</strong> — ignores other captchas on the page."
+    },
+    "docsInterceptorRecaptcha": {
+        "message": "<strong>reCaptcha script injection</strong> — enables reCaptcha interception (use with caution)."
+    },
+    "docsDefaultTimeoutToken": {
+        "message": "<strong>Token solving timeout</strong> — timeout for reCAPTCHA/hCaptcha tokens."
+    },
+    "docsDefaultTimeout": {
+        "message": "<strong>Regular captcha timeout</strong> — timeout for image/click captchas."
+    },
+    "docsAttemptsLimit": {
+        "message": "<strong>Attempts limit</strong> — max attempts per widget."
+    },
+    "docsSolveHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — enable hCaptcha solving."
+    },
+    "docsHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — standard token mode."
+    },
+    "docsHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — click/image challenge solving."
+    },
+    "docsSolveRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — enable reCaptcha V2 solving."
+    },
+    "docsSolveRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — enable reCaptcha V3 solving."
+    },
+    "docsSolveTurnstile": {
+        "message": "<strong>Turnstile</strong> — enable Cloudflare Turnstile solving."
+    },
+    "docsSolveGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — enable Geetest solving."
+    },
+    "docsSolveSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — enable Yandex SmartCaptcha solving."
+    },
+    "docsSolveAmazon": {
+        "message": "<strong>Amazon</strong> — enable Amazon/AWS WAF solving."
+    },
+    "docsSolveTencent": {
+        "message": "<strong>Tencent</strong> — enable Tencent solving."
+    },
+    "docsSolveYidun": {
+        "message": "<strong>Yidun</strong> — enable Yidun solving."
+    },
+    "docsSolveCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — enable CaptchaFox solving."
+    },
+    "docsSolveAntiBot": {
+        "message": "<strong>AntiBot</strong> — enable AntiBot solving."
+    },
+    "docsSolveIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — enable IconCaptcha solving."
+    },
+    "docsSolvepCaptcha": {
+        "message": "<strong>pCaptcha</strong> — enable pCaptcha solving."
+    },
+    "docsSolveNormal": {
+        "message": "<strong>Images</strong> — solve image text captchas."
+    },
+    "docsSolveFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — enable FaucetPay solving."
+    },
+    "docsSolveUpside": {
+        "message": "<strong>Upside-Down</strong> — enable Upside-Down solving."
+    },
+    "docsBlackList": {
+        "message": "<strong>Blacklist</strong> — disables extension scripts for the specified domains/URLs."
+    },
+    "docsProxy": {
+        "message": "<strong>Proxy</strong> — sent with captcha solving requests."
+    },
+    "docsSiteRules": {
+        "message": "<strong>Site rules</strong> — choose methods for matching URLs."
+    },
+    "docsScriptRules": {
+        "message": "<strong>Script rules</strong> — injects a JS file on matching URLs (requires \"Allow user scripts\" in chrome://extensions)."
+    },
+    "docsMenuAbout": {
+        "message": "About"
+    },
+    "docsMenuApiKey": {
+        "message": "API key"
+    },
+    "docsMenuEnablePlugin": {
+        "message": "ON/OFF"
+    },
+    "docsMenuSolveAutomatically": {
+        "message": "Solve automatically"
+    },
+    "docsMenuAutoSubmit": {
+        "message": "Auto submit"
+    },
+    "docsMenuTimeouts": {
+        "message": "Timeouts"
+    },
+    "docsMenuAttemptsLimit": {
+        "message": "Attempts limit"
+    },
+    "docsMenuBlacklist": {
+        "message": "Blacklist"
+    },
+    "docsMenuProxy": {
+        "message": "Proxy"
+    },
+    "docsMenuSiteRules": {
+        "message": "Site rules"
+    },
+    "docsMenuScriptRules": {
+        "message": "Script rules"
+    },
+    "docsAboutTitle": {
+        "message": "About"
+    },
+    "docsAboutText1": {
+        "message": "Tertuyul Solver & Bypass is a powerful automation tool that detects captchas and runs your scenarios on pages."
+    },
+    "docsAboutText2": {
+        "message": "It sends captchas for solving through your account, inserts answers, and lets you control behavior with rules and user scripts."
+    },
+    "docsApiKeyTitle": {
+        "message": "API key"
+    },
+    "docsApiKeyText": {
+        "message": "API key is required to connect your account. You can get it in your dashboard."
+    },
+    "docsEnablePluginTitle": {
+        "message": "ON/OFF"
+    },
+    "docsEnablePluginText": {
+        "message": "Fully enables or disables the extension on all sites."
+    },
+    "docsSolveAutomaticallyTitle": {
+        "message": "Solve automatically"
+    },
+    "docsSolveAutomaticallyText": {
+        "message": "Enable only the captcha types you want to solve automatically."
+    },
+    "docsSolveAutomaticallyList": {
+        "message": "<ul><li>If disabled — a solve button is shown on the page.</li><li>If enabled — tasks are sent automatically.</li></ul>"
+    },
+    "docsAutoSubmitTitle": {
+        "message": "Auto submit forms"
+    },
+    "docsAutoSubmitText1": {
+        "message": "Submits the form automatically after the captcha is solved."
+    },
+    "docsAutoSubmitText2": {
+        "message": "Use carefully to avoid repeated submissions on validation errors."
+    },
+    "docsAfterDecisionAntibotTitle": {
+        "message": "Solve after successful AntiBot"
+    },
+    "docsRefreshPageTitle": {
+        "message": "Refresh page if captcha fails"
+    },
+    "docsDeleteCookieTitle": {
+        "message": "Delete session cookies on refresh"
+    },
+    "docsOneCaptchaPerPageTitle": {
+        "message": "Solve only one captcha per page"
+    },
+    "docsSolverPanelTitle": {
+        "message": "Pinned solver panel"
+    },
+    "docsInterceptorRecaptchaTitle": {
+        "message": "reCaptcha script injection"
+    },
+    "docsTimeoutsTitle": {
+        "message": "Timeouts"
+    },
+    "docsTimeoutTokenText": {
+        "message": "How many seconds to wait for a captcha answer."
+    },
+    "docsTimeoutNormalText": {
+        "message": "How many seconds to wait for a captcha answer."
+    },
+    "docsAttemptsLimitTitle": {
+        "message": "Attempts limit"
+    },
+    "docsAttemptsLimitText": {
+        "message": "Limits the number of failed captcha attempts."
+    },
+    "docsResetSettingsTitle": {
+        "message": "Reset settings"
+    },
+    "docsResetSettingsText": {
+        "message": "Resets all settings to defaults while keeping the API key."
+    },
+    "docsBlacklistTitle": {
+        "message": "Blacklist"
+    },
+    "docsBlacklistText": {
+        "message": "On listed domains/URLs extension scripts do not run and captchas are not solved."
+    },
+    "docsProxyTitle": {
+        "message": "Proxy"
+    },
+    "docsProxyText1": {
+        "message": "Used for captcha solving. In most cases a proxy is not required."
+    },
+    "docsProxyText2": {
+        "message": "Format: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSiteRulesTitle": {
+        "message": "Site rules"
+    },
+    "docsSiteRulesText": {
+        "message": "Define allowed methods for matching URLs. The first match is used."
+    },
+    "docsScriptRulesTitle": {
+        "message": "Script rules"
+    },
+    "docsScriptRulesText": {
+        "message": "Injects a JS file when the URL contains the given pattern. Requires \"Allow user scripts\" in chrome://extensions."
+    },
+    "docsWindowConfigTitle": {
+        "message": "Window access to settings"
+    },
+    "docsWindowConfigText": {
+        "message": "If a variable name is set, settings are available as window.<name>. Leave empty to disable."
+    },
+    "docsMenuGeneral": {
+        "message": "General settings"
+    },
+    "docsMenuCaptchaTypes": {
+        "message": "Captcha types (popup)"
+    },
+    "docsMenuDetailed": {
+        "message": "Detailed settings"
+    },
+    "docsSettingEnablePlugin": {
+        "message": "Main extension switch. When disabled, no tasks are sent."
+    },
+    "docsSettingAutoSubmitForms": {
+        "message": "Submits the form that contains the captcha answer."
+    },
+    "docsSettingAfterDecisionAntibot": {
+        "message": "Starts solving only after AntiBot passes."
+    },
+    "docsSettingRefreshPage": {
+        "message": "Reloads the page if solving fails."
+    },
+    "docsSettingDeleteCookie": {
+        "message": "Clears session cookies before reload."
+    },
+    "docsSettingOneCaptchaPerPage": {
+        "message": "Ignores other widgets on the page."
+    },
+    "docsSettingSolverPanel": {
+        "message": "Moves the solver block to a fixed panel in the bottom-right corner so it is always visible."
+    },
+    "docsSettingInterceptorRecaptcha": {
+        "message": "Enables interception; use with caution."
+    },
+    "docsSettingDefaultTimeoutToken": {
+        "message": "How many seconds to wait for a captcha answer."
+    },
+    "docsSettingDefaultTimeout": {
+        "message": "How many seconds to wait for a captcha answer."
+    },
+    "docsSettingAttemptsLimit": {
+        "message": "Limits the number of failed captcha attempts."
+    },
+    "docsCaptchaTypesTitle": {
+        "message": "Captcha types (popup)"
+    },
+    "docsCaptchaTypesIntro": {
+        "message": "These switches are in the popup and control which captcha types are detected and solved."
+    },
+    "docsCaptchaHCaptcha": {
+        "message": "<strong>hCaptcha</strong> — enables hCaptcha detection and solving."
+    },
+    "docsCaptchaHCaptchaToken": {
+        "message": "<strong>hCaptcha Token</strong> — token mode (regular hCaptcha)."
+    },
+    "docsCaptchaHCaptchaClick": {
+        "message": "<strong>hCaptcha Click</strong> — image/click challenges."
+    },
+    "docsCaptchaRecaptchaV2": {
+        "message": "<strong>reCaptcha V2</strong> — standard reCaptcha V2."
+    },
+    "docsCaptchaRecaptchaV3": {
+        "message": "<strong>reCaptcha V3</strong> — reCaptcha V3 solving."
+    },
+    "docsCaptchaTurnstile": {
+        "message": "<strong>Turnstile</strong> — Cloudflare Turnstile."
+    },
+    "docsCaptchaGeetest": {
+        "message": "<strong>Geetest v3/v4</strong> — Geetest."
+    },
+    "docsCaptchaSmartCaptcha": {
+        "message": "<strong>SmartCaptcha</strong> — Yandex SmartCaptcha."
+    },
+    "docsCaptchaAmazon": {
+        "message": "<strong>Amazon</strong> — Amazon/AWS WAF."
+    },
+    "docsCaptchaTencent": {
+        "message": "<strong>Tencent</strong> — Tencent captcha."
+    },
+    "docsCaptchaYidun": {
+        "message": "<strong>Yidun</strong> — Yidun captcha."
+    },
+    "docsCaptchaCaptchaFox": {
+        "message": "<strong>CaptchaFox</strong> — CaptchaFox."
+    },
+    "docsCaptchaAntiBot": {
+        "message": "<strong>AntiBot</strong> — AntiBot."
+    },
+    "docsCaptchaIconCaptcha": {
+        "message": "<strong>IconCaptcha</strong> — IconCaptcha."
+    },
+    "docsCaptchapCaptcha": {
+        "message": "<strong>pCaptcha</strong> — pCaptcha."
+    },
+    "docsCaptchaNormal": {
+        "message": "<strong>Images</strong> — image text captchas."
+    },
+    "docsCaptchaFaucetPay": {
+        "message": "<strong>FaucetPay</strong> — FaucetPay."
+    },
+    "docsCaptchaUpside": {
+        "message": "<strong>Upside-Down</strong> — upside-down text captchas."
+    },
+    "docsSettingBlacklist": {
+        "message": "Comma-separated domains/URLs where the extension is disabled."
+    },
+    "docsSettingBlacklistExample": {
+        "message": "Example: <strong>example.com, https://site.com/path</strong>."
+    },
+    "docsSettingProxy": {
+        "message": "Used for captcha solving. In most cases a proxy is not required."
+    },
+    "docsSettingProxyFields": {
+        "message": "Format: <strong>type://login:pass@host:port</strong>."
+    },
+    "docsSettingSiteRules": {
+        "message": "Leave only the methods you want and remove the rest. You can enter multiple URLs separated by commas."
+    },
+    "docsSettingSiteRulesExample": {
+        "message": "Example: <strong>example.com, site.com/pay</strong> — leave only <strong>reCaptcha V2</strong>. First match applies."
+    },
+    "docsSettingScriptRules": {
+        "message": "Inject your JS file when the URL contains a pattern. You can enter multiple URLs separated by commas."
+    },
+    "docsSettingScriptRulesExample": {
+        "message": "Steps:<br>1) create a <strong>.js</strong> file with your code,<br>2) upload it to the rule,<br>3) enter a URL part (multiple values separated by commas).<br>Example URL: <strong>site.com/pay, example.com</strong> — the script runs on all pages that contain these fragments.<br>Example code:<pre class=\"doc-code\"><code>setTimeout(() => {\n  alert('Script started: ' + location.href);\n}, 2000);</code></pre><strong>Enable \"Allow user scripts\"</strong> in chrome://extensions."
+    },
+    "shortlinkTitle": {
+        "message": "Shortlink Settings"
+    },
+    "shortlinkDescription": {
+        "message": "Automatically resolve shortlink pages to their final URL using the API, block the page redirect, and go to the final link after the delay."
+    },
+    "shortlinkEnable": {
+        "message": "Enable shortlink solver"
+    },
+    "shortlinkHosts": {
+        "message": "Shortlink hosts (comma or newline separated)"
+    },
+    "shortlinkDelay": {
+        "message": "Redirect delay (seconds, counted from start including solve time)"
+    },
+    "shortlinkDefaultHosts": {
+        "message": "Default hosts (always enabled, cannot be removed)"
+    },
+    "shortlinkExtraHosts": {
+        "message": "Additional hosts (optional)"
+    }
+}
