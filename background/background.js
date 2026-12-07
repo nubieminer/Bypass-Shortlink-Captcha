@@ -167,10 +167,13 @@ async function content_trustedTap(msg, sender){
         await bringTabToFront(sender);
 
         // ---- human-like motion helpers ----
+        const fast = !!msg.fast;
         function rnd(min, max){ return min + Math.random() * (max - min); }
         async function moveTo(fromX, fromY, toX, toY){
             // curved multi-step movement with easing + jitter
-            const steps = Math.max(8, Math.min(28, Math.round(Math.hypot(toX - fromX, toY - fromY) / 18) + 8));
+            const steps = fast
+                ? Math.max(4, Math.min(10, Math.round(Math.hypot(toX - fromX, toY - fromY) / 40) + 4))
+                : Math.max(8, Math.min(28, Math.round(Math.hypot(toX - fromX, toY - fromY) / 18) + 8));
             const bend = (Math.random() - 0.5) * 40;
             const ctrlX = (fromX + toX) / 2 + bend;
             const ctrlY = (fromY + toY) / 2 + (Math.random() - 0.5) * 40;
@@ -183,7 +186,7 @@ async function content_trustedTap(msg, sender){
                 x = Math.round(x + (Math.random() - 0.5) * 2);
                 y = Math.round(y + (Math.random() - 0.5) * 2);
                 await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: x, y: y, button: "none" });
-                await sleep(rnd(8, 26));
+                await sleep(fast ? rnd(4, 10) : rnd(8, 26));
             }
         }
         async function clickAt(x, y){
@@ -205,10 +208,10 @@ async function content_trustedTap(msg, sender){
         for(const p of points){
             await moveTo(curX, curY, p.x, p.y);
             curX = Math.round(p.x); curY = Math.round(p.y);
-            await sleep(rnd(80, 180));
+            await sleep(fast ? rnd(30, 70) : rnd(80, 180));
             await clickAt(p.x, p.y);
             // randomized, human-like pause between separate taps
-            await sleep(rnd(550, 1250));
+            await sleep(fast ? rnd(220, 480) : rnd(550, 1250));
         }
         // brief settle movement after the last click
         await moveTo(curX, curY, curX + Math.round((Math.random() - 0.5) * 40), curY + Math.round(rnd(20, 50)));

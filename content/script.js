@@ -12,6 +12,7 @@ const SITE_RULE_METHODS = [
     "solveAntiBot",
     "solveIconCaptcha",
     "solveMcaptcha",
+    "solveNeCaptchav2",
     "solveAdslab",
     "solveSlider",
     "solvepCaptcha",
@@ -83,6 +84,7 @@ function registerPageConfigListener(){
         const nextConfig = changes.config.newValue;
         ensurePageConfigBridge(nextConfig);
         postMcaptchaEnabled(nextConfig);
+        postNeCaptchaV2Enabled(nextConfig);
         if((nextConfig.windowConfigName || "").trim()){
             postPageConfigMessage("mbConfigUpdate", nextConfig);
         }
@@ -147,10 +149,26 @@ function postMcaptchaEnabled(config){
         window.postMessage({ source: MB_PAGE_BRIDGE_SOURCE, type: "mbMcaptchaEnabled", enabled: enabled }, "*");
     }catch(e){}
 }
+function postNeCaptchaV2Enabled(config){
+    try{
+        const enabled = !!(config && config.isPluginEnabled && config.solveNeCaptchav2 && config.email);
+        window.postMessage({ source: MB_PAGE_BRIDGE_SOURCE, type: "necaptchav2Enabled", enabled: enabled }, "*");
+    }catch(e){}
+}
+// The necaptcha hunter runs in the MAIN world and may initialize before the
+// first enable message reaches it (manifest injection at document_start). Re-post
+// periodically so the flag is always current, and on storage changes.
+setInterval(function(){
+    Config.getAll().then(function(config){
+        postMcaptchaEnabled(config);
+        postNeCaptchaV2Enabled(config);
+    }).catch(function(){});
+}, 1000);
 Config.getAll().then(function(config){
     registerPageConfigListener();
     ensurePageConfigBridge(config);
     postMcaptchaEnabled(config);
+    postNeCaptchaV2Enabled(config);
     if(config.isPluginEnabled && config.email){
         if(isBlacklisted(config, location.href)){
             console.debug('[mb] url blacklisted', location.href);
@@ -286,10 +304,10 @@ background.onMessage.addListener(function(msg){
 });
 
 var pendingTrustedTaps = {};
-function requestTrustedTap(points, callback){
+function requestTrustedTap(points, callback, fast){
     var tapId = "tt-" + Date.now() + "-" + Math.random().toString(16).slice(2);
     pendingTrustedTaps[tapId] = callback;
-    safePostMessage(background, { action: "trustedTap", points: points, tapId: tapId });
+    safePostMessage(background, { action: "trustedTap", points: points, tapId: tapId, fast: !!fast });
 }
 function requestTrustedHold(point, ms){
     return new Promise(function(resolve){

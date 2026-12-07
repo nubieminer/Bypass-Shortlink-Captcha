@@ -1,6 +1,6 @@
 ﻿var Config = {
     default: {
-        configVersion: 17,
+        configVersion: 18,
         isPluginEnabled: true,
         apiKey: null,
         email: null,
@@ -24,6 +24,7 @@
         solvepCaptcha: true,
         solveIconCaptcha: true,
         solveMcaptcha: true,
+        solveNeCaptchav2: true,
         solveAdslab: true,
         solveSlider: true,
         solveGeetest: true,

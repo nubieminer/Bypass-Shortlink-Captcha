@@ -2,6 +2,12 @@ CaptchaProcessors.register({
     captchaType: "mcaptcha",
     canBeProcessed: function(widget, config){
         if(!config.solveMcaptcha){return false;}
+        // Avoid double-solving the same puzzle: if NeCaptchaV2 is enabled and has
+        // registered a widget for this exact image, let it handle the solve.
+        if(config.solveNeCaptchav2 && widget.imageKey){
+            var nw = document.querySelector('head > captcha-widgets > captcha-widget[data-captcha-type="necaptchav2"]');
+            if(nw && nw.dataset.imageKey === widget.imageKey){return false;}
+        }
         if(!widget.scene || !widget.ref){return false;}
         if(widget.variant === "agate"){
             var board = widget.boardId ? document.getElementById(widget.boardId) : document.querySelector('[class$="-board"]');

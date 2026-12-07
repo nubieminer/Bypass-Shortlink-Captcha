@@ -200,6 +200,7 @@ const SITE_RULE_METHODS = [
     { key: "solveAntiBot", label: "AntiBot" },
     { key: "solveIconCaptcha", label: "IconCaptcha" },
     { key: "solveMcaptcha", label: "Mcaptchav7" },
+    { key: "solveNeCaptchav2", label: "NeCaptchaV2" },
     { key: "solveAdslab", label: "AdsLab Image" },
     { key: "solveSlider", label: "Slider" },
     { key: "solvepCaptcha", label: "pCaptcha" },

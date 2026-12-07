@@ -31,6 +31,7 @@
                 "content/captcha/turnstile/processor.js",
                 "content/captcha/iconcaptcha/processor.js",
                 "content/captcha/mcaptcha/processor.js",
+                "content/captcha/necaptcha/processor.js",
                 "content/captcha/adslab/processor.js",
                 "content/captcha/slider/processor.js"
             ],
@@ -47,6 +48,21 @@
             "all_frames": true,
             "js": [
                 "content/captcha/mcaptcha/hunter.js"
+            ],
+            "matches": [
+                "<all_urls>"
+            ],
+            "exclude_matches": [
+                "*://*.hcaptcha.com/*",
+                "*://*.google.com/*"
+            ],
+            "run_at": "document_start",
+            "world": "MAIN"
+        },
+        {
+            "all_frames": true,
+            "js": [
+                "content/captcha/necaptcha/hunter.js"
             ],
             "matches": [
                 "<all_urls>"

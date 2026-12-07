@@ -69,6 +69,10 @@
         captcha.method = 'mcaptcha';
         return this.solve(captcha, {timeout: this.defaultTimeout});
     }
+    necaptchav2(captcha){
+        captcha.method = 'necaptchav2';
+        return this.solve(captcha, {timeout: this.defaultTimeout});
+    }
     async adslab(captcha){
         if(captcha.imageUrl){
             captcha.body = await this.imageToBase64(captcha.imageUrl);
