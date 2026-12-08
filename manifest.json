@@ -117,7 +117,7 @@
         "debugger",
         "declarativeNetRequest"
     ],
-    "version": "3.0.54",
+    "version": "3.0.55",
     "web_accessible_resources": [
         {
             "matches": [

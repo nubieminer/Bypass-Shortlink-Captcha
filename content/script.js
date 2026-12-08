@@ -304,10 +304,15 @@ background.onMessage.addListener(function(msg){
 });
 
 var pendingTrustedTaps = {};
-function requestTrustedTap(points, callback, fast){
+function requestTrustedTap(points, callback, fast, extra){
     var tapId = "tt-" + Date.now() + "-" + Math.random().toString(16).slice(2);
     pendingTrustedTaps[tapId] = callback;
-    safePostMessage(background, { action: "trustedTap", points: points, tapId: tapId, fast: !!fast });
+    var payload = { action: "trustedTap", points: points, tapId: tapId, fast: !!fast };
+    if(extra){
+        if(extra.relPoints){ payload.relPoints = extra.relPoints; }
+        if(extra.anchorSelector){ payload.anchorSelector = extra.anchorSelector; }
+    }
+    safePostMessage(background, payload);
 }
 function requestTrustedHold(point, ms){
     return new Promise(function(resolve){

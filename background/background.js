@@ -205,11 +205,32 @@ async function content_trustedTap(msg, sender){
         let curY = Math.max(1, Math.round(first.y + (Math.random() - 0.5) * 160));
         await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: curX, y: curY, button: "none" });
 
-        for(const p of points){
-            await moveTo(curX, curY, p.x, p.y);
-            curX = Math.round(p.x); curY = Math.round(p.y);
+        // When the caller provides normalized points + a selector, re-read the
+        // element's viewport rect right before EACH tap so scrolling / layout
+        // shifts / ads between taps can't make later taps miss the icon.
+        const rel = Array.isArray(msg.relPoints) ? msg.relPoints : null;
+        const sel = msg.anchorSelector || null;
+        async function livePoint(i){
+            if(!rel || !rel[i]){ return null; }
+            if(!sel){ return null; }
+            try{
+                const expr = "(()=>{var e=document.querySelector(" + JSON.stringify(sel) + ");if(!e)return null;var r=e.getBoundingClientRect();return {l:r.left,t:r.top,w:r.width,h:r.height};})()";
+                const res = await dbgSend(target, "Runtime.evaluate", { expression: expr, returnByValue: true });
+                const rr = res && res.result ? res.result.value : null;
+                if(!rr || !rr.w || !rr.h){ return null; }
+                return { x: rr.l + rel[i].x * rr.w, y: rr.t + rel[i].y * rr.h };
+            }catch(e){ return null; }
+        }
+
+        for(let i = 0; i < points.length; i++){
+            const p = points[i];
+            const live = await livePoint(i);
+            const tx = live ? live.x : p.x;
+            const ty = live ? live.y : p.y;
+            await moveTo(curX, curY, tx, ty);
+            curX = Math.round(tx); curY = Math.round(ty);
             await sleep(fast ? rnd(30, 70) : rnd(80, 180));
-            await clickAt(p.x, p.y);
+            await clickAt(tx, ty);
             // randomized, human-like pause between separate taps
             await sleep(fast ? rnd(220, 480) : rnd(550, 1250));
         }

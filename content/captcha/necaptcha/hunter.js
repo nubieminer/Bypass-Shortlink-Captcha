@@ -47,11 +47,25 @@
                     };
                     document.addEventListener('click', document.__mbBlankBlocker, true);
                 }
+                // While taps are being dispatched, a manual scroll (wheel/touch)
+                // shifts the canvas and makes remaining taps miss. Block scroll
+                // inputs only — NOT clicks/pointer, because our CDP-dispatched
+                // taps are trusted and must still reach the page.
+                if(!document.__mbScrollBlocker){
+                    document.__mbScrollBlocker = function(e){ e.preventDefault(); };
+                    window.addEventListener('wheel', document.__mbScrollBlocker, { capture: true, passive: false });
+                    window.addEventListener('touchmove', document.__mbScrollBlocker, { capture: true, passive: false });
+                }
             }else{
                 if(adOrigOpen){ window.open = adOrigOpen; adOrigOpen = null; }
                 if(document.__mbBlankBlocker){
                     document.removeEventListener('click', document.__mbBlankBlocker, true);
                     document.__mbBlankBlocker = null;
+                }
+                if(document.__mbScrollBlocker){
+                    window.removeEventListener('wheel', document.__mbScrollBlocker, { capture: true });
+                    window.removeEventListener('touchmove', document.__mbScrollBlocker, { capture: true });
+                    document.__mbScrollBlocker = null;
                 }
             }
         }catch(e){}

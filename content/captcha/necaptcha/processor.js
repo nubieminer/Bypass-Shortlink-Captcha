@@ -93,6 +93,17 @@ CaptchaProcessors.register({
             };
         });
 
+        // Normalized points (0..1 within the anchor element) + an anchor selector,
+        // so the background can re-read the element rect right before EACH tap.
+        // This keeps taps aligned even if the page scrolls or shifts mid-solve.
+        var relPoints = raw.map(function(p){
+            var lx = p.x, ly = p.y;
+            if(useCenter){ lx = p.x + p.w / 2; ly = p.y + p.h / 2; }
+            return { x: lx / logicalW, y: ly / logicalH };
+        });
+        var anchorSelector = null;
+        if(el && el.id){ anchorSelector = "#" + el.id; }
+
         function reportError(msg){
             Config.getAll().then(function(config){
                 if(config.refreshPage){
@@ -150,7 +161,7 @@ CaptchaProcessors.register({
                     return;
                 }
                 maybeVerify();
-            }, true);
+            }, true, { relPoints: relPoints, anchorSelector: anchorSelector });
         }catch(e){
             clearTimeout(adSuppressTimer);
             setAdSuppress(false);

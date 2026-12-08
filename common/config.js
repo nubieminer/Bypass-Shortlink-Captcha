@@ -34,7 +34,7 @@
         solveYidun: true,
         solveShortlink: true,
         shortlinkHosts: "",
-        shortlinkDefaultHosts: "srnky.com, exe.io, oii.io, exeygo.com, cuty.io, fc-lc.xyz, ez4short.com, shrinkme.click, lnbzi.com, xut.io, ouo.io, aii.sh, shortox.com, clksz.com, link.adlink.click, adurl.io, linkforearn.com, ouo.press, mitly.us, tm-earn.com, droplink.co, horrorpay.online",
+        shortlinkDefaultHosts: "srnky.com, exe.io, oii.io, exeygo.com, cuty.io, fc-lc.xyz, ez4short.com, shrinkme.click, lnbzi.com, xut.io, ouo.io, aii.sh, shortox.com, clksz.com, link.adlink.click, adurl.io, linkforearn.com, ouo.press, mitly.us, tm-earn.com, droplink.co, horrorpay.online, bicolink.com, adrev.link, gplinks.co, shrinki.cc, xixwall.fun, cuttty.com",
         shortlinkRedirectDelay: 60,
         blackListUrls: "b.stripecdn.com",
         hcaptchaEnterpriseDomains: "discord.com,steampowered.com,riotgames.com,elevenlabs.io,fazenda.gov.br,api.stripe.com",
