@@ -145,7 +145,9 @@ CaptchaProcessors.register({
         var mk = trackRect.width - knobRect.width;
         if(mk <= 0){ fail("SLIDER_NO_RANGE"); return; }
         var off = self._frameOffset();
-        var from = { x: off.x + knobRect.left + knobRect.width / 2, y: off.y + knobRect.top + knobRect.height / 2 };
+        var grabX = knobRect.left + knobRect.width * (0.5 + (Math.random() - 0.5) * 0.56);
+        var grabY = knobRect.top + knobRect.height * (0.5 + (Math.random() - 0.5) * 0.44);
+        var from = { x: off.x + grabX, y: off.y + grabY };
 
         var sampleExpr = "(function(){var p=document.querySelectorAll('#" + parts.box.id + " img')[1];var s=p?(p.style.transform||''):'';var m=/translateX\\(([-0-9.]+)px\\)/.exec(s);return m?parseFloat(m[1]):null;})()";
 

@@ -284,17 +284,17 @@ async function content_trustedHold(msg, sender){
     }
 }
 
-// Trusted CLOSED-LOOP DRAG for sliders: press the knob, then move it in small
-// increments, sampling a page value (the piece's translateX) after each step,
-// and release exactly when the sampled value reaches `targetValue`. This avoids
-// needing to know the site's internal (obfuscated) mapping curve.
+// Trusted CLOSED-LOOP DRAG for sliders. Events come from the browser input
+// pipeline (isTrusted=true), but the motion is shaped like a human drag:
+// approach, reaction delay, ease-in/out, vertical drift, a mid-drag aim pause,
+// closed-loop corrections, then a settle before release.
 async function content_trustedDragTo(msg, sender){
     if(!chrome.debugger || !chrome.debugger.attach){ throw new Error("DEBUGGER_UNAVAILABLE"); }
     const tabId = sender && sender.tab ? sender.tab.id : null;
     if(tabId === null || tabId === undefined){ throw new Error("NO_TAB_ID"); }
     const from = (msg.from && typeof msg.from.x === "number") ? msg.from : null;
     if(!from){ throw new Error("NO_POINT"); }
-    const maxDx = Number(msg.maxDx) || 0;
+    const maxDx = Math.max(1, Number(msg.maxDx) || 0);
     const targetValue = Number(msg.targetValue);
     const tol = Math.max(0.3, Number(msg.tol) || 0.6);
     const startDx = Math.max(0, Math.min(maxDx, Number(msg.startDx) || 0));
@@ -302,6 +302,11 @@ async function content_trustedDragTo(msg, sender){
     if(!expr || !isFinite(targetValue)){ throw new Error("NO_SAMPLE"); }
     const target = { tabId };
     let attached = false;
+    let pressed = false;
+    let ptrX = Math.round(from.x);
+    let ptrY = Math.round(from.y);
+    const rnd = (min, max) => min + Math.random() * (max - min);
+    const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
     try{
         let lastErr = null;
         for(let attempt = 0; attempt < 3 && !attached; attempt++){
@@ -312,8 +317,13 @@ async function content_trustedDragTo(msg, sender){
         await forceActive(target);
         await bringTabToFront(sender);
 
-        const x0 = Math.round(from.x);
-        const y0 = Math.round(from.y);
+        let vw = 1280, vh = 900;
+        try{
+            const r = await dbgSend(target, "Runtime.evaluate", { expression: "({w:innerWidth,h:innerHeight})", returnByValue: true });
+            const v = r && r.result ? r.result.value : null;
+            if(v && v.w > 80 && v.h > 80){ vw = v.w; vh = v.h; }
+        }catch(e){}
+
         async function sample(){
             try{
                 const r = await dbgSend(target, "Runtime.evaluate", { expression: expr, returnByValue: true });
@@ -321,58 +331,142 @@ async function content_trustedDragTo(msg, sender){
                 return (typeof v === "number" && isFinite(v)) ? v : null;
             }catch(e){ return null; }
         }
+        async function moveTo(x, y, dragging){
+            const nx = clamp(Math.round(x), 1, vw - 2);
+            const ny = clamp(Math.round(y), 1, vh - 2);
+            if(nx === ptrX && ny === ptrY){ return false; }
+            await dbgSend(target, "Input.dispatchMouseEvent", {
+                type: "mouseMoved", x: nx, y: ny,
+                button: dragging ? "left" : "none",
+                buttons: dragging ? 1 : 0
+            });
+            ptrX = nx; ptrY = ny;
+            return true;
+        }
 
-        await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: x0, y: y0, button: "none" });
-        await sleep(60);
+        const x0 = clamp(Math.round(from.x), 1, vw - 2);
+        const y0 = clamp(Math.round(from.y), 1, vh - 2);
+
+        const startAx = clamp(Math.round(x0 + rnd(-170, 170)), 2, vw - 3);
+        const startAy = clamp(Math.round(y0 + rnd(-110, 110)), 2, vh - 3);
+        ptrX = startAx; ptrY = startAy;
+        await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: startAx, y: startAy, button: "none" });
+        const aSteps = Math.round(rnd(8, 15));
+        const ctrlX = (startAx + x0) / 2 + rnd(-35, 35);
+        const ctrlY = (startAy + y0) / 2 + rnd(-28, 28);
+        for(let i = 1; i <= aSteps; i++){
+            const t = i / aSteps;
+            const it = 1 - t;
+            const x = it * it * startAx + 2 * it * t * ctrlX + t * t * x0 + rnd(-1.2, 1.2);
+            const y = it * it * startAy + 2 * it * t * ctrlY + t * t * y0 + rnd(-1.2, 1.2);
+            await moveTo(x, y, false);
+            await sleep(rnd(5, 13) + (Math.random() < 0.06 ? rnd(10, 35) : 0));
+        }
+        await moveTo(x0, y0, false);
+        await sleep(rnd(90, 230));
+
         await dbgSend(target, "Input.dispatchMouseEvent", { type: "mousePressed", x: x0, y: y0, button: "left", buttons: 1, clickCount: 1 });
+        pressed = true;
+        ptrX = x0; ptrY = y0;
+        await sleep(rnd(95, 230));
 
+        const yDrift = rnd(0.6, 2.8);
+        const yAmp = rnd(1.4, 3.3);
+        const yPhase = rnd(3.4, 5.9);
         let curDx = 0;
-        let val = null;
-        // Phase 1: coarse jump near the estimated position (no sampling spam).
-        if(startDx > 4){
-            const jumpSteps = 6;
-            for(let i = 1; i <= jumpSteps; i++){
-                const x = Math.round(x0 + startDx * (i / jumpSteps));
-                await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: x, y: y0, button: "left", buttons: 1 });
-                await sleep(26);
+        function yAt(dx){
+            const u = clamp(dx / maxDx, 0, 1);
+            return y0 + yDrift * u + yAmp * Math.sin(2 * Math.PI * u + yPhase) + rnd(-0.55, 0.55);
+        }
+        async function dragTo(toDx, duration, ease){
+            toDx = clamp(toDx, 0, maxDx);
+            const fromDx = curDx;
+            const dist = toDx - fromDx;
+            if(Math.abs(dist) < 0.4){ return; }
+            const dur = Math.max(60, duration);
+            const steps = Math.round(clamp(dur / rnd(9, 14), 4, 90));
+            const jitter = Math.min(1.0, Math.abs(dist) / 10);
+            for(let i = 1; i <= steps; i++){
+                const t = i / steps;
+                let e;
+                if(ease === 1){ e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+                else{ e = 1 - Math.pow(1 - t, 3); }
+                let dx = fromDx + dist * e;
+                if(i > 1 && i < steps){ dx += rnd(-jitter, jitter); }
+                dx = clamp(dx, 0, maxDx);
+                await moveTo(x0 + dx, yAt(dx), true);
+                curDx = dx;
+                if(i < steps){ await sleep(rnd(3, 9) + (Math.random() < 0.07 ? rnd(6, 18) : 0)); }
             }
-            curDx = Math.round(startDx);
-            val = await sample();
         }
-        // Phase 2: fine bidirectional adjust until inside tolerance.
-        let iter = 0;
-        const maxIter = 60;
-        while(iter++ < maxIter){
-            if(val !== null && Math.abs(val - targetValue) <= tol){ break; }
-            let dir;
-            if(val === null){ dir = (curDx < maxDx) ? 1 : -1; }
-            else if(val < targetValue){ dir = 1; }
-            else { dir = -1; }
-            const fineStep = (val === null) ? 2 : (Math.abs(val - targetValue) > 8 ? 2 : 1);
-            const next = Math.max(0, Math.min(maxDx, curDx + dir * fineStep));
-            if(next === curDx){ break; }
-            curDx = next;
-            const x = Math.round(x0 + curDx + (Math.random() - 0.5) * 0.8);
-            const y = Math.round(y0 + (Math.random() - 0.5) * 1.2);
-            await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: x, y: y, button: "left", buttons: 1 });
-            await sleep(24);
-            val = await sample();
+
+        if(startDx > 3){
+            const part = startDx * rnd(0.58, 0.78);
+            await dragTo(part, clamp(150 + part * rnd(1.0, 1.9), 190, 600), 1);
+            await sleep(rnd(105, 200));
+            await dragTo(startDx, clamp(90 + Math.abs(startDx - curDx) * rnd(1.1, 2.1), 130, 480), 0);
+        }else if(targetValue > 6){
+            const probe = Math.min(maxDx, rnd(28, 60));
+            await dragTo(probe, rnd(120, 210), 0);
+            await sleep(rnd(105, 170));
         }
-        // If we never got a usable sample, cancel the drag safely (release at 0
-        // so the widget treats it as "x<2" and does NOT submit a bad answer).
+
+        let val = await sample();
         if(val === null){
             for(let i = 1; i <= 8; i++){
-                await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseMoved", x: Math.round(x0 + curDx * (1 - i / 8)), y: y0, button: "left", buttons: 1 });
-                await sleep(18);
+                const dx = curDx * (1 - i / 8);
+                await moveTo(x0 + dx, yAt(dx), true);
+                await sleep(rnd(8, 16));
             }
-            await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseReleased", x: x0, y: y0, button: "left", buttons: 0, clickCount: 1 });
+            await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseReleased", x: ptrX, y: ptrY, button: "left", buttons: 0, clickCount: 1 });
+            pressed = false;
             return { ok: false, reason: "NO_SAMPLE", sample: null, dx: curDx };
         }
-        await sleep(70);
-        const xEnd = Math.round(x0 + curDx);
-        await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseReleased", x: xEnd, y: y0, button: "left", buttons: 0, clickCount: 1 });
-        return { ok: true, sample: val, dx: curDx, error: Math.abs(val - targetValue) };
+
+        let gain = curDx > 8 ? val / curDx : 0.98;
+        if(!isFinite(gain) || gain < 0.35){ gain = 0.98; }
+        gain = clamp(gain, 0.35, 1.6);
+
+        let prevDx = curDx;
+        let prevVal = val;
+        let rounds = 0;
+        while(rounds < 6){
+            if(val !== null && Math.abs(targetValue - val) <= tol){ break; }
+            if(val === null){ break; }
+            const err = targetValue - val;
+            let need = err / gain;
+            if(Math.abs(need) < 0.35){ break; }
+            let step;
+            const absNeed = Math.abs(need);
+            if(absNeed > 18){ step = Math.sign(need) * Math.min(absNeed, rnd(14, 20)); }
+            else if(absNeed > 5){ step = need * rnd(0.75, 0.95); }
+            else if(absNeed > 1.6){ step = Math.sign(need) * Math.max(1, absNeed * rnd(0.55, 0.85)); }
+            else { step = Math.sign(need); }
+            const to = clamp(curDx + step, 0, maxDx);
+            if(Math.abs(to - curDx) < 0.5){ break; }
+            await dragTo(to, clamp(45 + Math.abs(step) * rnd(1.8, 3.4), 55, 420), Math.abs(step) > 8 ? 1 : 0);
+            val = await sample();
+            rounds++;
+            if(val !== null && Math.abs(targetValue - val) <= tol){ break; }
+            if(val !== null && Math.abs(curDx - prevDx) >= 1.5){
+                const measured = (val - prevVal) / (curDx - prevDx);
+                if(isFinite(measured) && measured > 0.3 && measured < 2.0){
+                    gain = clamp(gain * 0.5 + measured * 0.5, 0.35, 1.6);
+                }
+            }
+            prevDx = curDx;
+            prevVal = val;
+            await sleep(rnd(32, 85));
+        }
+
+        await sleep(rnd(90, 230));
+        await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseReleased", x: ptrX, y: ptrY, button: "left", buttons: 0, clickCount: 1 });
+        pressed = false;
+        return { ok: true, sample: val, dx: curDx, error: val === null ? null : Math.abs(val - targetValue) };
     } finally {
+        if(pressed){
+            try{ await dbgSend(target, "Input.dispatchMouseEvent", { type: "mouseReleased", x: ptrX, y: ptrY, button: "left", buttons: 0, clickCount: 1 }); }catch(e){}
+        }
         if(attached){ await debuggerDetach(target); }
     }
 }
